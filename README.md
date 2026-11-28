@@ -115,11 +115,9 @@ Contributions, independent reproductions and research collaborations are welcome
 
 VeriCAE aims to make goal-driven CAE research less dependent on any single agent host or simulation platform, while continuously improving research autonomy, reproducibility and independent verification.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/vericae/images/03-roadmap/03-roadmap-en-dark-web.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./docs/vericae/images/03-roadmap/03-roadmap-en-light-web.svg">
-  <img src="./docs/vericae/images/03-roadmap/03-roadmap-en-light-web.svg" alt="VeriCAE connects agent hosts to CAE solvers. The existing route runs from OpenAI Codex through VeriCAE and AbqJobPilot to Abaqus, with Ansys and COMSOL Multiphysics on the roadmap.">
-</picture>
+<a href="./docs/vericae/images/03-roadmap/03-roadmap-en-light-web.svg#gh-light-mode-only"><img src="./docs/vericae/images/03-roadmap/03-roadmap-en-light-web.svg" alt="VeriCAE connects agent hosts to CAE solvers. The existing route runs from OpenAI Codex through VeriCAE and AbqJobPilot to Abaqus, with Ansys and COMSOL Multiphysics on the roadmap."></a>
+<a href="./docs/vericae/images/03-roadmap/03-roadmap-en-dark-web.svg#gh-dark-mode-only"><img src="./docs/vericae/images/03-roadmap/03-roadmap-en-dark-web.svg" alt="VeriCAE connects agent hosts to CAE solvers. The existing route runs from OpenAI Codex through VeriCAE and AbqJobPilot to Abaqus, with Ansys and COMSOL Multiphysics on the roadmap."></a>
+
 <!-- AGENT-READABLE DIAGRAM SUMMARY: The road ahead
 - Layer / Section 1: Agent hosts & harnesses. OpenAI Codex (Supported), DeepSeek Harness (In Development), Claude Code (Planned), Grok Build (Planned), Google Antigravity (In Development).
 - Layer / Section 2: Research orchestration. VeriCAE (Released). Verifiable Goal-Driven CAE research. Hypotheses · evidence · independent review.
