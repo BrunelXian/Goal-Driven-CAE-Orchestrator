@@ -39,11 +39,8 @@ At the engineering foundation of VeriCAE is **Verified-Model-First**: scientific
 
 ### What can you investigate?
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/vericae/images/01-applications/01-applications-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./docs/vericae/images/01-applications/01-applications-en-light.svg">
-  <img src="./docs/vericae/images/01-applications/01-applications-en-light.svg" alt="Beyond numerical simulation: four research directions in one virtual laboratory — scientific discovery, inverse identification, design and process optimisation, and sequential decision-making.">
-</picture>
+<a href="./docs/vericae/images/01-applications/01-applications-en-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-en-light.svg" alt="Beyond numerical simulation: four research directions in one virtual laboratory — scientific discovery, inverse identification, design and process optimisation, and sequential decision-making."></a>
+<a href="./docs/vericae/images/01-applications/01-applications-en-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-en-dark.svg" alt="Beyond numerical simulation: four research directions in one virtual laboratory — scientific discovery, inverse identification, design and process optimisation, and sequential decision-making."></a>
 <!-- AGENT-READABLE DIAGRAM SUMMARY: Beyond numerical simulation
 - Subtitle: One virtual laboratory, different scientific questions.
 - Card 01: Scientific Discovery. Why? Example: Agent-led discovery of physical laws and counterexamples. A question mark highlights the force–displacement curve that peaks and turns downward.
