@@ -128,4 +128,4 @@ The development of VeriCAE is informed by ongoing research in computational mech
 
 *These projects inform the ongoing development and intended research applications of VeriCAE.*
 
-[Research Agenda](docs/vericae/RESEARCH-AGENDA.md) · [Integration & Compatibility](docs/COMPATIBILITY.md)
+[Q&A](docs/vericae/RESEARCH-AGENDA.md) · [Integration & Compatibility](docs/COMPATIBILITY.md)

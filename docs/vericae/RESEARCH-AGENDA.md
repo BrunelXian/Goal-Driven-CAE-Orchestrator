@@ -1,4 +1,4 @@
-# Research agenda · Verifiable agentic simulation
+# Q&A · Verifiable agentic simulation
 
 **Under what conditions can a CAE research agent choose its next experiment, and what evidence should make it stop?** VeriCAE makes that question testable. A researcher specifies a quantity of interest, units, admissible model changes, evidence requirements and a stopping condition. Four persistent research roles interpret that contract. AbqJobPilot records which experiment an operator authorized, which process ran and which result bytes it produced.
 
