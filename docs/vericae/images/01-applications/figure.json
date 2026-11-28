@@ -63,6 +63,22 @@
       "violet": "#EAE2F3",
       "violetInk": "#6D587C",
       "contour": "#64766D"
+    },
+    "dark": {
+      "paper": "#171C20",
+      "white": "#20272C",
+      "ink": "#F0F0E8",
+      "muted": "#BFCDCA",
+      "rule": "#758B96",
+      "blue": "#425A68",
+      "blueInk": "#B3D2E4",
+      "green": "#3D6050",
+      "greenInk": "#B6DCAD",
+      "gold": "#665536",
+      "goldInk": "#F1D08A",
+      "violet": "#534862",
+      "violetInk": "#D6BDEB",
+      "contour": "#ABC3B8"
     }
   },
   "cards": [

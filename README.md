@@ -39,7 +39,18 @@ At the engineering foundation of VeriCAE is **Verified-Model-First**: scientific
 
 ### What can you investigate?
 
-![Four directions of computational research. Scientific Discovery asks “Why?” Inverse Identification asks “What is it?” Design & Process Optimisation asks “Which is better?” Sequential Decision-Making asks “What to do next?”](docs/vericae/images/01-applications/01-applications-en-light.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/vericae/images/01-applications/01-applications-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/vericae/images/01-applications/01-applications-en-light.svg">
+  <img src="./docs/vericae/images/01-applications/01-applications-en-light.svg" alt="Beyond numerical simulation: four research directions in one virtual laboratory — scientific discovery, inverse identification, design and process optimisation, and sequential decision-making.">
+</picture>
+<!-- AGENT-READABLE DIAGRAM SUMMARY: Beyond numerical simulation
+- Subtitle: One virtual laboratory, different scientific questions.
+- Card 01: Scientific Discovery. Why? Example: Agent-led discovery of physical laws and counterexamples. A question mark highlights the force–displacement curve that peaks and turns downward.
+- Card 02: Inverse Identification. What is it? Example: Small-punch constitutive calibration. Test observations and a model curve share the force–travel axes.
+- Card 03: Design & Process Optimisation. Which is better? Example: Structural & manufacturing optimisation. Truss layouts A, B and C share a span and loading, with B marked for comparison.
+- Card 04: Sequential Decision-Making. What to do next? Example: Laser deposition scan-path learning. The agent sends an action to the CAE environment and receives physical feedback.
+-->
 
 *Illustrative research directions. [See current verification scope](docs/COMPATIBILITY.md#what-has-been-verified).*
 

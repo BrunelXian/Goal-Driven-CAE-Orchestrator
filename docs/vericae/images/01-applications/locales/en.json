@@ -1,5 +1,5 @@
 {
-  "title": "Four directions of computational research",
+  "title": "Beyond numerical simulation",
   "subtitle": "One virtual laboratory, different scientific questions.",
   "exampleLabel": "Example:",
   "cards": {
@@ -7,12 +7,12 @@
       "name": "Scientific Discovery",
       "question": "Why?",
       "body": "Discover physical mechanisms, scaling laws and counterexamples through agent-led numerical experiments.",
-      "example": "Physical mechanisms & scaling laws",
+      "example": "Agent-led discovery of physical laws and counterexamples",
       "labels": {
-        "size": "log size",
-        "response": "log response"
+        "force": "Force",
+        "displacement": "Displacement"
       },
-      "alt": "Two geometrically similar cantilevers are compared with a scaling trend. One open point departs from the trend."
+      "alt": "A fixed cantilever with a U-shaped notch carries a downward tip load. Four force–displacement curves share an origin. Three rise throughout, while one peaks and turns downward. A small question mark marks its descending branch."
     },
     "inverse": {
       "name": "Inverse Identification",

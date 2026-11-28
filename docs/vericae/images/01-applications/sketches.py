@@ -11,38 +11,39 @@ def axes(s, g, x, top, right, bottom):
 
 
 def discovery(s, g, labels, accent):
-    # Two similar cantilevers, with the same loading and support conventions.
-    for y, length, depth in [(41, 86, 12), (94, 137, 19)]:
-        left = 31
-        tip = left + length
-        s.path(
-            g,
-            f"M{left} {y} Q{left + length * 0.55} {y} {tip} {y + 3} "
-            f"l0 {depth} Q{left + length * 0.45} {y + depth} {left} {y + depth}Z",
-            fill=accent,
-        )
-        for i in range(1, 6):
-            x = left + length * i / 6
-            s.path(g, f"M{x} {y + i * 0.43} l0 {depth}", stroke="contour", weight=1.1)
-        s.path(
-            g,
-            f"M{left} {y + depth / 2} Q{left + length / 2} {y + depth / 2} {tip} {y + depth / 2 + 3}",
-            stroke="contour",
-            weight=1,
-        )
-        s.path(g, f"M{left} {y - 5} v{depth + 12}", weight=2.6)
-        for a in range(-4, depth + 6, 6):
-            s.path(g, f"M{left - 7} {y + a + 5} l6 -5", weight=1.25)
-        arrow(s, g, f"M{tip} {y - 24} l0 20")
-    axes(s, g, 230, 26, 477, 108)
-    s.label(g, 232, 15, labels["response"])
-    s.label(g, 474, 128, labels["size"], anchor="end")
-    s.path(g, "M247 101 Q338 75 458 33", stroke=accent + "Ink", weight=3)
-    for x, y in [(254, 99), (279, 94), (312, 79), (337, 74), (371, 61), (403, 54), (446, 39)]:
-        s.dot(g, x, y, 3.1, "ink", "ink", 1)
-    s.path(g, "M404 56 l0 23", stroke="contour", weight=1.2, dash="3 4")
-    s.dot(g, 404, 84, 4.5, "paper", "ink", 2)
-    s.label(g, 416, 90, "?", color=accent + "Ink", size=21)
+    # The mesh follows the U-shaped cut. Its mid-row sags below the notch root.
+    beam = s.group(g, "translate(21 48)")
+    s.path(beam, "M0 0 H39 V6 A10 10 0 0 0 59 6 V0 Q106 -0.6 156 0 "
+           "V33 Q80 34 0 33 Z", fill=accent, weight=2.25)
+    for x, top in [(20, 0), (39, 6), (49, 16), (59, 6), (81, 0), (108, 0), (133, 0)]:
+        s.path(beam, f"M{x} {top+1} V32", stroke="contour", weight=1)
+    s.path(beam, "M1 17 H22 C35 17 39 24 49 24 S65 17 81 17 H155",
+           stroke="contour", weight=1)
+    s.path(beam, "M0 -5 Q-0.6 15 0 38", weight=2.5)
+    for y in range(-3, 38, 7):
+        s.path(beam, f"M0 {y} l-7 6", weight=1.4)
+    arrow(s, beam, "M156 -29 Q155 -17 156 -3")
+    s.label(beam, 165, -17, "P", size=16, color="ink")
+
+    s.path(g, "M207 65 q15 -1 29 0", stroke="muted", weight=1.3, end="url(#arrow-muted)")
+    plot = s.group(g, "translate(279 0)")
+    axes(s, plot, 0, 14, 188, 104)
+    s.label(plot, 0, 0, labels["force"], size=15, anchor="middle").set(
+        "transform", "translate(-10 60) rotate(-90)")
+    s.label(plot, 93, 125, labels["displacement"], size=15, anchor="middle")
+
+    # Three responses rise throughout. A fourth reaches a peak and softens.
+    for curve, color, dash in [
+        ("M0 104 Q76 74 165 17", "ink", None),
+        ("M0 104 Q76 91 165 61", "blueInk", "7 3"),
+        ("M0 104 Q76 101 165 81", "muted", None),
+    ]:
+        s.path(plot, curve, stroke=color, weight=1.9, dash=dash)
+    pen = accent + "Ink"
+    s.path(plot, "M0 104 C36 86 65 40 105 34 C130 30 149 37 165 46",
+           stroke=pen, weight=2.5)
+    s.dot(plot, 165, 46, 2.5, "paper", pen, 1.4)
+    s.text(plot, 174, 45, "?", 20, weight=700, color=pen).set("transform", "rotate(7 174 45)")
 
 
 def inverse(s, g, labels, accent):
