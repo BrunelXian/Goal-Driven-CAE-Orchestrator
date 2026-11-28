@@ -1,2 +1,4 @@
 # Preserve the approved SVG's original bytes, including its CRLF line endings.
 03-roadmap-en-light.svg -text whitespace=trailing-space,space-before-tab,cr-at-eol
+# The web exports embed the original font notices, including their whitespace.
+03-roadmap-en-*-web.svg -text whitespace=-blank-at-eol,cr-at-eol
