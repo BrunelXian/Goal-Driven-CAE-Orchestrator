@@ -11,16 +11,16 @@
 <table align="center">
   <thead>
     <tr>
-      <th align="center" width="200">Goal-Driven</th>
-      <th align="center" width="200">Agent-Led</th>
-      <th align="center" width="200">Verifiable</th>
+      <th align="center" width="220">Goal-Driven</th>
+      <th align="center" width="220">Agent-Led</th>
+      <th align="center" width="220">Verifiable</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center">Human-defined objectives</td>
-      <td align="center">AI-led investigation</td>
-      <td align="center">Evidence-based findings</td>
+      <td align="center" width="33.33%">Human-defined objectives</td>
+      <td align="center" width="33.33%">AI-led investi&shy;gation</td>
+      <td align="center" width="33.33%">Evidence-based findings</td>
     </tr>
   </tbody>
 </table>
