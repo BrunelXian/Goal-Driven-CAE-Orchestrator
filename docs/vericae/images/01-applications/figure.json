@@ -1,0 +1,86 @@
+{
+  "layout": {
+    "width": 1216,
+    "margin": 32,
+    "columnGap": 22,
+    "rowGap": 22,
+    "columns": 2,
+    "gridTop": 132,
+    "padding": 24,
+    "headingBaseline": 41,
+    "headingIndent": 44,
+    "questionBaseline": 88,
+    "artTop": 109,
+    "artWidth": 514,
+    "artHeight": 137,
+    "bodyGap": 25,
+    "bodyLeading": 25,
+    "ruleGap": 17,
+    "exampleGap": 25,
+    "bottom": 22,
+    "radius": 17,
+    "seed": 47
+  },
+  "type": {
+    "title": 48,
+    "subtitle": 24,
+    "heading": 27,
+    "number": 21,
+    "question": 40,
+    "body": 19.5,
+    "example": 19,
+    "annotation": 16
+  },
+  "fonts": {
+    "display": {
+      "family": "Comic Neue",
+      "regular": "ComicNeue-400.woff2",
+      "bold": "ComicNeue-700.woff2",
+      "license": "ComicNeue-OFL.txt",
+      "fallback": "cursive, sans-serif"
+    },
+    "body": {
+      "family": "Lato",
+      "regular": "Lato-400.woff2",
+      "bold": "Lato-700.woff2",
+      "license": "Lato-OFL.txt",
+      "fallback": "sans-serif"
+    }
+  },
+  "themes": {
+    "light": {
+      "paper": "#FFFEFA",
+      "white": "#FFFFFF",
+      "ink": "#292D2B",
+      "muted": "#545C57",
+      "rule": "#B3C5CC",
+      "blue": "#DFEBF3",
+      "blueInk": "#486675",
+      "green": "#E1EEDB",
+      "greenInk": "#426746",
+      "gold": "#FAEEC5",
+      "goldInk": "#856321",
+      "violet": "#EAE2F3",
+      "violetInk": "#6D587C",
+      "contour": "#64766D"
+    }
+  },
+  "cards": [
+    {
+      "id": "discovery",
+      "color": "green"
+    },
+    {
+      "id": "inverse",
+      "color": "blue"
+    },
+    {
+      "id": "design",
+      "color": "gold"
+    },
+    {
+      "id": "sequential",
+      "color": "violet"
+    }
+  ]
+}

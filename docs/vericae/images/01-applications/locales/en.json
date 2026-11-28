@@ -1,0 +1,58 @@
+{
+  "title": "Four directions of computational research",
+  "subtitle": "One virtual laboratory, different scientific questions.",
+  "exampleLabel": "Example:",
+  "cards": {
+    "discovery": {
+      "name": "Scientific Discovery",
+      "question": "Why?",
+      "body": "Discover physical mechanisms, scaling laws and counterexamples through agent-led numerical experiments.",
+      "example": "Physical mechanisms & scaling laws",
+      "labels": {
+        "size": "log size",
+        "response": "log response"
+      },
+      "alt": "Two geometrically similar cantilevers are compared with a scaling trend. One open point departs from the trend."
+    },
+    "inverse": {
+      "name": "Inverse Identification",
+      "question": "What is it?",
+      "body": "Identify unknown material and model parameters by comparing simulations with experimental observations.",
+      "example": "Small-punch constitutive calibration",
+      "labels": {
+        "force": "Force",
+        "travel": "Travel",
+        "test": "Test",
+        "model": "Model"
+      },
+      "alt": "A punch loads a thin specimen clamped across a die opening. Test points and a model curve share force–travel axes."
+    },
+    "design": {
+      "name": "Design & Process Optimisation",
+      "question": "Which is better?",
+      "body": "Explore design alternatives and optimise engineering parameters under physical constraints.",
+      "example": "Structural & manufacturing optimisation",
+      "labels": {
+        "candidates": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "alt": "Three truss candidates share a span, supports and central load. A pencil check marks one candidate for comparison."
+    },
+    "sequential": {
+      "name": "Sequential Decision-Making",
+      "question": "What to do next?",
+      "body": "Use CAE as a physics-based environment for reinforcement learning and adaptive strategy development.",
+      "example": "Laser deposition scan-path learning",
+      "labels": {
+        "agent": "Agent",
+        "environment": "CAE environment",
+        "action": "Action",
+        "feedback": "Physical feedback"
+      },
+      "alt": "An agent chooses a scan action. A CAE model of a deposition path returns physical feedback to the agent."
+    }
+  }
+}

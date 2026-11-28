@@ -31,18 +31,17 @@
 
 ## 1. What is VeriCAE?
 
-VeriCAE is an open-source AI research framework for computational engineering. Rather than prescribing every simulation step, researchers define a scientific goal. VeriCAE helps organize a persistent research team, formulate hypotheses, plan numerical experiments, review models, analyze evidence and decide what to investigate next.
+VeriCAE is an open-source agentic research framework designed to transform CAE from a human-operated simulation tool into a virtual laboratory for AI agents.
 
-The framework is built on three principles: **Verified-Model-First** — start from a model qualified for the research question; **Goal-Driven** — investigate within explicit objectives and constraints; **Verifiable** — connect scientific claims to evidence and independent review.
+Instead of prescribing every simulation step, researchers define scientific objectives. A coordinated team of AI agents formulates hypotheses, designs numerical experiments, evaluates evidence and determines what to investigate next.
+
+At the engineering foundation of VeriCAE is **Verified-Model-First**: scientific exploration is grounded in baseline models qualified for the research question. Scientific findings are supported by traceable evidence and subject to independent verification.
 
 ### What can you investigate?
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/vericae/images/research-applications-dark.svg">
-  <img src="docs/vericae/images/research-applications-light.svg" alt="Four research applications: 01 Inverse Identification — small-punch material calibration; 02 Simulation-Driven Scientific Discovery — scaling laws and dimensionless analysis; 03 Engineering Design and Process Optimization — laser deposition scan strategy; 04 Mechanism and Sensitivity Investigation — structural failure or thermal distortion." width="100%">
-</picture>
+![Four directions of computational research. Scientific Discovery asks “Why?” Inverse Identification asks “What is it?” Design & Process Optimisation asks “Which is better?” Sequential Decision-Making asks “What to do next?”](docs/vericae/images/01-applications/01-applications-en-light.svg)
 
-*Illustrative research applications for planning, investigation and verification. These examples do not imply that every scenario has passed end-to-end real-solver validation.*
+*Illustrative research directions. [See current verification scope](docs/COMPATIBILITY.md#what-has-been-verified).*
 
 ## 2. How does VeriCAE work?
 
