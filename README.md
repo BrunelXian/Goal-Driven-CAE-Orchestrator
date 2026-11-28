@@ -4,9 +4,26 @@
 
 # VeriCAE
 
-**Verifiable, Goal-Driven CAE Research Agent**
+**An Agentic Research Framework for CAE**
 
-*From research questions to evidence-based engineering decisions.*
+*Turning CAE into a virtual laboratory for AI-driven scientific discovery.*
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center" width="220">Goal-Driven</th>
+      <th align="center" width="220">Agent-Led</th>
+      <th align="center" width="220">Verifiable</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" width="33.33%">Human-defined objectives</td>
+      <td align="center" width="33.33%">AI-led investi&shy;gation</td>
+      <td align="center" width="33.33%">Evidence-based findings</td>
+    </tr>
+  </tbody>
+</table>
 
 **English** · [简体中文](README_CN.md)
 
