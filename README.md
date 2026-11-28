@@ -113,26 +113,19 @@ Contributions, independent reproductions and research collaborations are welcome
 
 ## 5. Roadmap
 
-![Figure 03 — OpenAI Codex is supported. DeepSeek Harness and Google Antigravity are in development. Claude Code and Grok Build are planned. VeriCAE connects to Abaqus through AbqJobPilot. AnsJobPilot for Ansys and COMSOL MCP Agent for COMSOL Multiphysics are planned.](docs/vericae/images/ecosystem-roadmap.png)
+VeriCAE aims to make goal-driven CAE research less dependent on any single agent host or simulation platform, while continuously improving research autonomy, reproducibility and independent verification.
 
-*VeriCAE's evolving ecosystem of agent hosts, research orchestration, execution platforms and CAE solvers.*
-
-These are future research and engineering priorities, not claims of completed capabilities in v1.0.0.
-
-- **Autonomous numerical experiments:** qualify general execution-environment binding, new-task real-solver execution and independently verified results.
-- **Simulation-driven scientific discovery:** investigate hypothesis generation, scaling laws, counterexamples and informative experiment selection under a research budget.
-- **Material and process research:** explore small-punch and tensile-test inverse identification, design optimization and additive manufacturing process studies.
-- **Multi-solver and multiphysics research:** explore additional CAE backends and verifiable coupled thermo-mechanical and fluid–structure workflows.
-
-[Research agenda](docs/vericae/RESEARCH-AGENDA.md) · [Current verification boundaries](docs/COMPATIBILITY.md)
+![VeriCAE ecosystem roadmap showing agent hosts, research orchestration, execution platforms and CAE solvers by integration maturity](docs/vericae/images/03-roadmap/03-roadmap-en-light.svg)
 
 ### Research Projects
 
-Related research programmes that inform the development and application of VeriCAE. Each repository maintains its own scientific and validation status.
+The development of VeriCAE is informed by ongoing research in computational mechanics and advanced manufacturing.
 
-| Project | Research focus |
-| --- | --- |
-| [**RL-LAM-ScanOpt**](https://github.com/BrunelXian/RL-LAM-ScanOpt) | Laser additive manufacturing: scan-path optimisation, LDED benchmarks and FEA teacher data. A target application for VeriCAE. |
-| [**SP-InvOpt / SMALL-PUNCH**](https://github.com/SHUAIXSYU/SMALL-PUNCH) | Small Punch Test inverse optimisation: material constitutive parameter identification from force–displacement curves. Earlier GD-CAE and AbqJobPilot workflows have supported this research. |
+| Project | Research Focus | Role of VeriCAE |
+| --- | --- | --- |
+| [**RL-LAM-ScanOpt**](https://github.com/BrunelXian/RL-LAM-ScanOpt) | Reinforcement learning for laser additive manufacturing optimisation | A CAE-backed reinforcement learning environment and a virtual laboratory for agent-led scientific discovery. |
+| [**SP-InvOpt**](https://github.com/SHUAIXSYU/SMALL-PUNCH) | Small Punch Test and inverse material parameter identification | Goal-driven inverse identification, adaptive numerical experimentation and independent scientific verification. |
 
-These links identify related research, not completed VeriCAE 1.0.0 end-to-end qualifications. Further projects will be added as they are made public.
+*These projects inform the ongoing development and intended research applications of VeriCAE.*
+
+[Research Agenda](docs/vericae/RESEARCH-AGENDA.md) · [Integration & Compatibility](docs/COMPATIBILITY.md)

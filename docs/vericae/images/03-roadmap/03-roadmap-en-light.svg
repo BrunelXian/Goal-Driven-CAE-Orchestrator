@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="955" viewBox="0 0 1500 955" role="img" aria-labelledby="title desc">
+<title id="title">VeriCAE — The road ahead</title><desc id="desc">OpenAI Codex: Supported; DeepSeek Harness: In Development; Claude Code: Planned; Grok Build: Planned; Google Antigravity: In Development; VeriCAE: Released; AbqJobPilot: Released; AnsJobPilot: Planned; COMSOL MCP Agent: Planned; Abaqus: Integration Available; Ansys: Planned; COMSOL Multiphysics: Planned</desc>
+<rect width="1500" height="955" fill="#FFFEFA"/>
+<path d="M62 109 Q157 107 252 108.5 T385 108" fill="none" stroke="#DFEBF3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="60" y="87" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="51" font-weight="700" fill="#292D2B">The road ahead</text>
+<text x="63" y="132" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="20" font-weight="400" fill="#545C57">One research framework, more agent hosts and CAE solvers.</text>
+<text x="995" y="41" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="20" font-weight="700" fill="#292D2B">Integration maturity</text>
+<path d="M1000 55.44 C1002.5 55.73 1012.5 55.82 1015.0 55.41 Q1020.05 55.59 1018.26 61 C1019.69 63.2 1018.19 69.6 1018.49 71 Q1019.10 77.77 1015 75.93 C1012.2 76.18 1002.8 77.59 1000 77.52 Q995.26 74.97 995.09 71 C994.46 68.6 996.74 62.8 993.23 61 Q994.52 56.71 1000 56.38 Z" fill="#E1EEDB" stroke="#292D2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="1029" y="72" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="17" font-weight="700" fill="#292D2B">Available</text>
+<path d="M1146 56.22 C1148.5 57.00 1158.5 55.01 1161.0 57.29 Q1167.58 54.23 1165.37 61 C1165.48 63.2 1165.56 69.6 1166.15 71 Q1165.06 76.57 1161 77.45 C1158.2 77.62 1148.8 77.31 1146 74.93 Q1141.93 77.04 1141.40 71 C1141.66 68.6 1140.19 62.8 1142.04 61 Q1140.01 56.21 1146 55.09 Z" fill="#FAEEC5" stroke="#292D2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="4 3"/>
+<text x="1175" y="72" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="17" font-weight="700" fill="#292D2B">In development</text>
+<path d="M1341 56.12 C1343.5 54.25 1353.5 55.29 1356.0 57.06 Q1360.09 56.87 1362.14 61 C1361.40 63.2 1361.48 69.6 1359.89 71 Q1360.94 77.76 1356 77.84 C1353.2 76.22 1343.8 75.79 1341 77.83 Q1336.18 77.16 1334.41 71 C1335.11 68.6 1337.19 62.8 1336.18 61 Q1337.07 55.76 1341 57.59 Z" fill="#EAE2F3" stroke="#292D2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="4 3"/>
+<text x="1370" y="72" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="17" font-weight="700" fill="#292D2B">Planned</text>
+<path d="M995 100 Q1013.2 99.4 1030 100" fill="none" stroke="#292D2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="1039" y="105" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="17" font-weight="400" fill="#545C57">existing</text>
+<path d="M1140 100 Q1158.7 99.4 1176 100" fill="none" stroke="#545C57" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="6 6"/>
+<text x="1185" y="105" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="17" font-weight="400" fill="#545C57">roadmap</text>
+<text x="62" y="169" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="21" font-weight="700" fill="#545C57">01</text>
+<text x="106" y="169" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="23" font-weight="700" fill="#292D2B">Agent hosts &amp; harnesses</text>
+<path d="M104 177.5 c24 1.6 58 3.1 98 -0.7" fill="none" stroke="#B3C5CC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M218.0 308.0 C218.0 343.0 550.0 319 550.0 357" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M544.69 348.53 L550.0 357 L555.31 348.53" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M523.0 299.2 C523.0 334.2 650.0 319 650.0 357" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
+<path d="M644.69 348.53 L650.0 357 L655.31 348.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M788.0 295.2 C788.0 330.2 750.0 319 750.0 357" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
+<path d="M744.69 348.53 L750.0 357 L755.31 348.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M1044.0 298.8 C1044.0 333.8 850.0 319 850.0 357" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
+<path d="M844.69 348.53 L850.0 357 L855.31 348.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M1311.0 296.0 C1311.0 331.0 950.0 319 950.0 357" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
+<path d="M944.69 348.53 L950.0 357 L955.31 348.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M578.48 560 C578.48 609 340.0 599 340.0 648" fill="none" stroke="#292D2B" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M334.69 639.53 L340.0 648 L345.31 639.53" fill="none" stroke="#292D2B" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M750.0 560 C750.0 609 750.0 599 750.0 648" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
+<path d="M744.69 639.53 L750.0 648 L755.31 639.53" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M921.52 560 C921.52 609 1160.0 599 1160.0 648" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
+<path d="M1154.69 639.53 L1160.0 648 L1165.31 639.53" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M340.0 764 C340.0 800 340.0 806 340.0 837" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M334.69 828.53 L340.0 837 L345.31 828.53" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M750.0 764 C750.0 800 750.0 806 750.0 837" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
+<path d="M744.69 828.53 L750.0 837 L755.31 828.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M1160.0 764 C1160.0 800 1160.0 806 1160.0 837" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
+<path d="M1154.69 828.53 L1160.0 837 L1165.31 828.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<g id="openai_codex">
+<path d="M79 185.23 C155.6 186.11 280.4 187.55 357.0 187.06 Q374.66 186.89 374.79 204.0 C375.13 230.2 373.30 268.6 372.18 290.0 Q373.02 306.41 357.0 308.88 C277.3 308.74 158.7 307.73 79 305.77 Q63.60 305.59 60.62 290.0 C63.08 262.6 61.41 227.8 61.59 204.0 Q61.11 185.10 79 185.57 Z" fill="#E1EEDB" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<g id="icon-terminal-75-212" transform="translate(75 212.35) scale(1.05)">
+<path d="M13 8.36 C22.4 8.18 45.6 8.26 55.0 8.79 Q63.04 9.97 64.08 18 C64.18 25.5 63.11 39.2 63.24 45 Q61.14 51.38 55 54.28 C45.0 54.60 23.0 52.39 13 54.39 Q6.43 51.99 3.33 45 C3.57 37.1 3.44 24.6 3.30 18 Q5.18 9.01 13 11.51 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M7 22 Q34.7 21.4 61 22" fill="none" stroke="#292D2B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<ellipse cx="13" cy="16" rx="1.3" ry="1.3" fill="#292D2B" stroke="#292D2B" stroke-width="1"/>
+<ellipse cx="19" cy="16" rx="1.3" ry="1.3" fill="#292D2B" stroke="#292D2B" stroke-width="1"/>
+<path d="M15 30 L24 37 L15 44 M30 44 L44 44" fill="none" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M51 47 l7 0" fill="none" stroke="#537654" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="155" y="240.0" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="23" font-weight="700" fill="#292D2B">OpenAI Codex</text>
+<text x="155" y="270.0" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="22" font-weight="700" fill="#426746">Supported</text>
+</g>
+<g id="deepseek_harness">
+<path d="M415.0 202.33 C473.0 202.39 573.0 203.20 631.0 202.65 Q649.86 200.61 647.97 219.2 C648.21 236.8 649.72 267.5 647.67 281.2 Q647.44 297.45 631.0 299.51 C570.5 298.16 475.5 296.83 415.0 299.99 Q396.54 298.05 399.09 281.2 C399.23 262.7 397.75 234.8 398.24 219.2 Q399.00 200.55 415.0 203.30 Z" fill="#FAEEC5" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 7"/>
+<g id="icon-whale-411-222" transform="translate(411.0 222.48) scale(0.84)">
+<path d="M5 32 C9 21 23 20 35 27 Q46 34 51 27 Q46 21 48 14 Q55 16 57 22 Q61 18 65 18 Q64 27 56 31 C50 45 37 52 23 49 Q6 46 5 32 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<ellipse cx="15" cy="31" rx="1.8" ry="1.8" fill="#292D2B" stroke="none" stroke-width="2.5"/>
+<path d="M28 38 Q31 44 37 43" fill="none" stroke="#292D2B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="473.0" y="243.2" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="15" font-weight="700" fill="#292D2B">DeepSeek Harness</text>
+<text x="473.0" y="273.2" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="19" font-weight="700" fill="#856321">In Development</text>
+</g>
+<g id="claude_code">
+<path d="M689.0 199.28 C741.6 198.16 834.4 196.73 887.0 197.23 Q905.13 196.93 902.19 215.2 C902.47 232.8 903.85 263.5 903.85 277.2 Q903.15 294.37 887.0 294.94 C832.1 295.79 743.9 295.96 689.0 293.02 Q672.68 292.46 671.10 277.2 C671.93 258.7 670.36 230.8 673.09 215.2 Q673.44 198.99 689.0 198.58 Z" fill="#EAE2F3" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 7"/>
+<g id="icon-starburst-685-218" transform="translate(685.0 218.48) scale(0.84)">
+<path d="M29 24 Q26 18 20 10 L33 22 L37 6 Q39 17 38 24 L52 14 L44 28 L62 26 L46 34 L58 46 L41 40 L44 58 L33 44 L23 58 L25 41 L8 47 L21 34 L5 28 L23 27 L13 17 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="747.0" y="239.2" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="19" font-weight="700" fill="#292D2B">Claude Code</text>
+<text x="747.0" y="269.2" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="19" font-weight="700" fill="#6D587C">Planned</text>
+</g>
+<g id="grok_build">
+<path d="M945.0 201.94 C997.6 202.90 1090.4 202.10 1143.0 201.47 Q1160.69 203.31 1160.88 218.8 C1158.45 236.4 1161.67 267.1 1160.05 280.8 Q1159.26 299.52 1143.0 297.95 C1088.1 297.27 999.9 296.31 945.0 299.45 Q929.35 298.73 927.47 280.8 C927.43 262.3 929.39 234.4 929.62 218.8 Q928.51 200.92 945.0 200.70 Z" fill="#EAE2F3" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 7"/>
+<g id="icon-bot-941-222" transform="translate(941.0 222.08) scale(0.84)">
+<path d="M20 16.89 C23.3 19.33 43.7 19.22 47.0 19.74 Q58.79 19.05 58.31 30 C59.66 31.3 57.69 43.2 58.92 43 Q57.20 56.39 47 55.08 C43.2 55.43 23.8 56.37 20 54.22 Q7.25 56.65 7.71 43 C7.99 41.3 9.73 30.6 8.01 30 Q8.05 17.29 20 16.19 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M33 18 Q34.2 12.4 34 8" fill="none" stroke="#292D2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<ellipse cx="34" cy="6" rx="3" ry="3" fill="#DFEBF3" stroke="#292D2B" stroke-width="2"/>
+<ellipse cx="23" cy="34" rx="3" ry="4" fill="#292D2B" stroke="#292D2B" stroke-width="1"/>
+<ellipse cx="43" cy="34" rx="3" ry="4" fill="#292D2B" stroke="#292D2B" stroke-width="1"/>
+<path d="M26 45 Q34 48 41 44" fill="none" stroke="#292D2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M8 28 L3 29 L3 43 L8 44 M59 28 L64 28 L64 43 L59 44" fill="none" stroke="#292D2B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="1003.0" y="242.8" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="23" font-weight="700" fill="#292D2B">Grok Build</text>
+<text x="1003.0" y="272.8" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="19" font-weight="700" fill="#6D587C">Planned</text>
+</g>
+<g id="google_antigravity">
+<path d="M1201.0 199.41 C1260.2 200.42 1361.8 200.35 1421.0 200.57 Q1438.34 199.36 1438.47 216.0 C1437.85 233.6 1438.22 264.3 1438.69 278.0 Q1437.53 293.26 1421.0 295.43 C1359.3 293.79 1262.7 293.40 1201.0 294.66 Q1182.95 293.77 1184.37 278.0 C1182.12 259.5 1182.63 231.6 1182.38 216.0 Q1183.58 198.56 1201.0 199.92 Z" fill="#FAEEC5" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 7"/>
+<g id="icon-arch-1197-219" transform="translate(1197.0 219.28) scale(0.84)">
+<path d="M8 53 C15 46 19 34 23 23 Q27 11 33 11 C41 10 44 21 47 31 Q53 47 59 52 Q51 52 44 42 C39 35 37 31 33 31 C28 31 25 38 21 43 Q14 53 8 53 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="1259.0" y="240.0" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="15" font-weight="700" fill="#292D2B">Google Antigravity</text>
+<text x="1259.0" y="270.0" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="19" font-weight="700" fill="#856321">In Development</text>
+</g>
+<path d="M497 372 L497 566 Q498 572 511 572 L997 570 Q1023 569 1025 550 L1025 376" fill="#DFEBF3" stroke="#292D2B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M507 359.49 C642.8 359.88 857.2 359.04 993.0 357.49 Q1019.10 358.67 1019.48 384 C1016.50 431.0 1018.45 495.0 1019.53 534 Q1017.99 558.77 993 560.25 C851.8 558.60 648.2 559.02 507 558.74 Q483.57 558.30 483.32 534 C480.60 485.0 482.81 427.0 481.95 384 Q482.57 357.50 507 358.94 Z" fill="#E1EEDB" stroke="#292D2B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<g id="icon-notebook-519-377" transform="translate(519 377) scale(1.62)">
+<path d="M4 9 Q18 4 34 12 Q49 4 65 9 L66 55 Q50 50 34 59 Q18 51 3 55 Z" fill="#DFEBF3" stroke="#292D2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M7 5 Q22 2 34 10 Q49 2 62 5 L62 50 Q48 47 34 55 Q20 47 7 50 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M34 10 Q34.7 31.9 34 55" fill="none" stroke="#292D2B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M12 18 L28 16 L29 38 L13 40 Z" fill="#E1EEDB" stroke="#292D2B" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M17 17 Q18.2 27.4 18 39" fill="none" stroke="#292D2B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M22 17 Q23.2 27.4 23 39" fill="none" stroke="#292D2B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M12 24 Q21.2 22.9 29 23" fill="none" stroke="#292D2B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M12 31 Q21.2 29.9 29 30" fill="none" stroke="#292D2B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M13 18 Q21.7 27.4 29 38" fill="none" stroke="#292D2B" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M13 40 Q21.2 27.4 28 16" fill="none" stroke="#292D2B" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M41 17 l14 -1 M41 24 l12 -1 M41 31 l13 -1" fill="none" stroke="#292D2B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M42 39 l4 4 l9 -10" fill="none" stroke="#426746" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="662" y="420" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="57" font-weight="700" fill="#292D2B">VeriCAE</text>
+<text x="664" y="450" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="25" font-weight="700" fill="#426746">Released</text>
+<text x="514" y="505" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="20" font-weight="700" fill="#292D2B">Verifiable Goal-Driven CAE research</text>
+<text x="515" y="535" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="22" font-weight="400" fill="#545C57">Hypotheses · evidence · independent review</text>
+<text x="62" y="397" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="21" font-weight="700" fill="#545C57">02</text>
+<text x="106" y="397" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="23" font-weight="700" fill="#292D2B">Research orchestration</text>
+<path d="M104 405.5 c35 -3.4 88 1.5 128 -0.3" fill="none" stroke="#B3C5CC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="83" y="454" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="25" font-weight="700" fill="#292D2B"></text>
+<text x="83" y="484" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="24" font-weight="400" fill="#292D2B"></text>
+<text x="62" y="619" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="21" font-weight="700" fill="#545C57">03</text>
+<text x="106" y="619" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="21" font-weight="700" fill="#292D2B">Execution platforms</text>
+<path d="M104 627.5 c25 3.2 71 -2.8 98 -0.5" fill="none" stroke="#B3C5CC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<g id="abqjobpilot">
+<path d="M177 651.80 C268.0 649.46 412.0 648.21 503.0 650.47 Q518.41 648.95 520.55 667 C520.03 690.3 520.81 726.2 521.00 745 Q519.26 762.40 503 763.57 C408.4 760.34 271.6 762.83 177 761.96 Q159.02 762.42 158.13 745 C161.42 720.6 160.41 688.1 160.48 667 Q160.21 651.14 177 648.51 Z" fill="#E1EEDB" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<g id="icon-clipboard-176-672" transform="translate(176 672) scale(0.98)">
+<path d="M17 7.34 C24.9 9.34 42.1 8.01 50.0 10.39 Q53.40 9.06 55.83 14 C53.39 27.7 53.58 44.4 54.60 56 Q54.42 62.75 50 60.22 C41.7 61.53 25.3 61.68 17 60.42 Q10.44 60.29 10.24 56 C13.18 41.8 10.61 26.7 11.35 14 Q13.79 10.27 17 10.02 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M23 11 L23 5 L43 5 L43 11 L47 11 L47 17 L19 17 L19 11 Z" fill="#E1EEDB" stroke="#292D2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M19 25 l3 3 l6 -7" fill="none" stroke="#426746" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M33 25 Q40.2 24.4 46 25" fill="none" stroke="#292D2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M19 37 l3 3 l6 -7" fill="none" stroke="#426746" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M33 37 Q40.2 36.4 46 37" fill="none" stroke="#292D2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M19 49 l3 3 l6 -7" fill="none" stroke="#426746" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M33 49 Q40.2 48.4 46 49" fill="none" stroke="#292D2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M52 45 L60 45 L60 53 L52 53 Z" fill="#DFEBF3" stroke="#292D2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="254" y="690" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="27" font-weight="700" fill="#292D2B">AbqJobPilot</text>
+<text x="255" y="718" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="21" font-weight="700" fill="#426746">Released</text>
+<text x="255" y="742" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="18" font-weight="400" fill="#545C57">MCP execution platform</text>
+</g>
+<g id="ansjobpilot">
+<path d="M587 650.62 C678.0 651.69 822.0 649.73 913.0 650.17 Q930.96 650.68 929.44 667 C930.08 690.3 929.72 726.2 929.77 745 Q930.67 762.87 913 760.19 C818.4 763.78 681.6 760.29 587 763.67 Q571.52 761.77 570.31 745 C568.47 720.6 569.37 688.1 570.91 667 Q568.32 651.81 587 650.97 Z" fill="#EAE2F3" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 7"/>
+<g id="icon-adapter-586-672" transform="translate(586 672) scale(1.03)">
+<path d="M23 21.57 C27.2 20.64 40.8 19.88 45.0 21.58 Q51.07 20.73 49.55 26 C52.60 30.4 49.85 39.7 49.20 43 Q50.98 50.60 45 49.67 C40.5 50.04 27.5 47.38 23 49.94 Q18.54 48.24 17.54 43 C18.34 38.3 15.12 29.9 16.41 26 Q15.83 18.92 23 21.53 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M26 26 L26 42 M33 26 L33 42 M40 26 L40 42" fill="none" stroke="#292D2B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M34 20 L34 9 M29 9 L29 3 M39 9 L39 3 M34 49 L34 56 Q34 60 25 60 L11 60 M34 56 Q34 60 43 60 L57 60" fill="none" stroke="#292D2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M6 52.61 C7.0 55.76 11.0 54.44 12.0 55.13 Q15.19 53.25 14.64 56 C13.70 58.3 13.71 62.2 13.69 64 Q14.98 67.76 12 64.27 C10.9 66.25 7.1 66.72 6 65.97 Q3.13 64.32 2.19 64 C2.82 61.6 3.69 58.1 4.08 56 Q3.41 55.78 6 55.40 Z" fill="#DFEBF3" stroke="#292D2B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M55 55.90 C56.0 54.48 60.0 53.78 61.0 55.28 Q64.87 52.35 62.90 56 C61.34 58.3 61.72 62.2 61.96 64 Q62.70 67.11 61 65.23 C59.9 64.53 56.1 66.24 55 64.15 Q53.13 66.12 52.89 64 C54.76 61.6 52.36 58.1 54.56 56 Q53.66 54.33 55 53.34 Z" fill="#EAE2F3" stroke="#292D2B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="664" y="690" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="27" font-weight="700" fill="#292D2B">AnsJobPilot</text>
+<text x="665" y="718" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="21" font-weight="700" fill="#6D587C">Planned</text>
+<text x="665" y="742" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="18" font-weight="400" fill="#545C57">MCP execution platform</text>
+</g>
+<g id="comsol_mcp_execution_agent">
+<path d="M997 651.18 C1088.0 650.14 1232.0 651.50 1323.0 648.52 Q1339.28 648.28 1338.93 667 C1341.22 690.3 1340.09 726.2 1340.43 745 Q1338.23 762.21 1323 760.29 C1228.4 763.49 1091.6 761.86 997 760.44 Q979.15 762.67 980.52 745 C979.60 720.6 979.42 688.1 981.47 667 Q979.26 650.81 997 648.30 Z" fill="#EAE2F3" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 7"/>
+<g id="icon-adapter-996-672" transform="translate(996 672) scale(1.03)">
+<path d="M23 21.58 C27.2 19.86 40.8 20.87 45.0 19.36 Q49.44 21.34 52.70 26 C50.52 30.4 49.47 39.7 50.53 43 Q49.77 47.21 45 49.29 C40.5 49.67 27.5 50.19 23 50.81 Q15.58 47.95 15.13 43 C16.73 38.3 17.79 29.9 17.30 26 Q15.58 21.04 23 20.91 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M26 26 L26 42 M33 26 L33 42 M40 26 L40 42" fill="none" stroke="#292D2B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M34 20 L34 9 M29 9 L29 3 M39 9 L39 3 M34 49 L34 56 Q34 60 25 60 L11 60 M34 56 Q34 60 43 60 L57 60" fill="none" stroke="#292D2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M6 54.92 C7.0 53.53 11.0 54.54 12.0 55.88 Q13.10 55.24 12.66 56 C12.25 58.3 13.02 62.2 14.88 64 Q12.59 67.55 12 64.62 C10.9 66.07 7.1 64.58 6 67.35 Q5.69 66.27 5.45 64 C4.18 61.6 5.76 58.1 4.43 56 Q4.31 52.19 6 55.07 Z" fill="#DFEBF3" stroke="#292D2B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M55 54.37 C56.0 54.30 60.0 54.51 61.0 52.65 Q61.98 52.55 64.50 56 C62.18 58.3 62.94 62.2 64.17 64 Q62.96 67.23 61 66.40 C59.9 65.66 56.1 67.62 55 65.81 Q51.80 65.73 54.09 64 C54.41 61.6 52.96 58.1 52.65 56 Q52.52 53.25 55 55.51 Z" fill="#EAE2F3" stroke="#292D2B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="1074" y="690" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="18" font-weight="700" fill="#292D2B">COMSOL MCP Agent</text>
+<text x="1075" y="718" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="21" font-weight="700" fill="#6D587C">Planned</text>
+<text x="1075" y="742" text-anchor="start" font-family="Lato, Arial, sans-serif" font-size="18" font-weight="400" fill="#545C57">MCP execution platform</text>
+</g>
+<text x="62" y="815" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="21" font-weight="700" fill="#545C57">04</text>
+<text x="106" y="815" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="23" font-weight="700" fill="#292D2B">CAE solvers</text>
+<path d="M104 823.5 c36 -0.8 61 -2.7 98 0.6" fill="none" stroke="#B3C5CC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<g id="abaqus">
+<path d="M202.0 838.60 C278.0 840.25 402.0 837.24 478.0 840.00 Q494.12 838.88 493.49 856 C496.45 870.3 495.61 898.2 495.35 909 Q494.50 926.53 478.0 927.49 C398.9 926.62 281.1 926.27 202.0 924.66 Q184.09 924.71 186.37 909 C186.13 893.8 184.67 868.6 185.83 856 Q183.66 840.68 202.0 838.36 Z" fill="#E1EEDB" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<g id="icon-mesh-201-855" transform="translate(201.0 855) scale(0.97)">
+<path d="M5 15 Q29 14 58 32 L60 45 Q31 27 6 31 Z" fill="#DFEBF3" stroke="#292D2B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M5 15 L6 31 M15 15 L17 32 M25 17 L28 34 M36 20 L39 38 M47 25 L49 41 M58 32 L60 45 M6 23 Q29 20 59 39" fill="none" stroke="#292D2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M5 12 L5 35 M1 15 L1 34" fill="none" stroke="#292D2B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M57 10 L57 25 M52 20 L57 26 L62 20" fill="none" stroke="#292D2B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="273.0" y="876" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="25" font-weight="700" fill="#292D2B">Abaqus</text>
+<text x="273.0" y="904" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="20" font-weight="700" fill="#426746">Integration Available</text>
+</g>
+<g id="ansys">
+<path d="M625.0 839.60 C693.2 837.88 806.8 840.78 875.0 839.64 Q890.77 840.44 893.60 856 C892.62 870.3 891.03 898.2 892.74 909 Q892.11 927.61 875.0 927.70 C804.0 925.47 696.0 927.51 625.0 927.60 Q608.25 924.96 609.31 909 C609.08 893.8 609.26 868.6 607.32 856 Q609.11 839.16 625.0 840.11 Z" fill="#EAE2F3" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 7"/>
+<g id="icon-beam-624-855" transform="translate(624.0 855) scale(0.97)">
+<path d="M7 20 L48 10 L61 20 L20 32 Z" fill="#DFEBF3" stroke="#292D2B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M20 32 L61 20 L61 39 L20 51 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M7 20 L20 32 L20 51 L7 39 Z" fill="#FAEEC5" stroke="#292D2B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M28.2 29.6 Q28.9 38.5 28.2 48.6" fill="none" stroke="#292D2B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M36.4 27.2 Q37.1 36.1 36.4 46.2" fill="none" stroke="#292D2B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M44.599999999999994 24.8 Q45.3 33.7 44.599999999999994 43.8" fill="none" stroke="#292D2B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M52.8 22.4 Q53.5 31.3 52.8 41.4" fill="none" stroke="#292D2B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M20 41 Q41.2 34.4 61 29" fill="none" stroke="#292D2B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M27 15 Q34.2 19.9 40 26" fill="none" stroke="#292D2B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M38 12 Q45.2 16.9 51 23" fill="none" stroke="#292D2B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="696.0" y="876" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="25" font-weight="700" fill="#292D2B">Ansys</text>
+<text x="696.0" y="904" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="20" font-weight="700" fill="#6D587C">Planned</text>
+</g>
+<g id="comsol_multiphysics">
+<path d="M1035.0 838.05 C1103.2 837.26 1216.8 840.66 1285.0 840.51 Q1300.75 839.41 1302.89 856 C1302.86 870.3 1303.62 898.2 1300.83 909 Q1303.16 926.64 1285.0 925.88 C1214.0 926.18 1106.0 926.15 1035.0 925.08 Q1016.63 926.64 1018.06 909 C1018.94 893.8 1018.64 868.6 1016.89 856 Q1018.37 840.40 1035.0 838.07 Z" fill="#EAE2F3" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 7"/>
+<g id="icon-contour-1034-855" transform="translate(1034.0 855) scale(0.97)">
+<path d="M5 14 Q25 9 61 17 L61 53 Q29 46 5 50 Z" fill="#FFFFFF" stroke="#292D2B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M5 16 Q19 8 29 18 Q36 28 27 39 Q20 49 5 47 Z" fill="#DFEBF3" stroke="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M5 23 Q17 16 22 24 Q28 32 19 38 Q14 44 5 40 Z" fill="#E1EEDB" stroke="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M5 28 Q14 23 17 29 Q20 34 13 37 L5 35 Z" fill="#FAEEC5" stroke="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M29 18 Q36 28 27 39 Q20 49 5 47 M22 24 Q28 32 19 38 Q14 44 5 40 M17 29 Q20 34 13 37 L5 35 M45 15 Q37 30 46 48 M55 16 Q48 32 56 51" fill="none" stroke="#64766D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</g>
+<text x="1106.0" y="876" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="15" font-weight="700" fill="#292D2B">COMSOL Multiphysics</text>
+<text x="1106.0" y="904" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="20" font-weight="700" fill="#6D587C">Planned</text>
+</g>
+</svg>
