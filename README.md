@@ -115,7 +115,19 @@ Contributions, independent reproductions and research collaborations are welcome
 
 VeriCAE aims to make goal-driven CAE research less dependent on any single agent host or simulation platform, while continuously improving research autonomy, reproducibility and independent verification.
 
-![VeriCAE ecosystem roadmap showing agent hosts, research orchestration, execution platforms and CAE solvers by integration maturity](docs/vericae/images/03-roadmap/03-roadmap-en-light.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/vericae/images/03-roadmap/03-roadmap-en-dark-web.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/vericae/images/03-roadmap/03-roadmap-en-light-web.svg">
+  <img src="./docs/vericae/images/03-roadmap/03-roadmap-en-light-web.svg" alt="VeriCAE connects agent hosts to CAE solvers. The existing route runs from OpenAI Codex through VeriCAE and AbqJobPilot to Abaqus, with Ansys and COMSOL Multiphysics on the roadmap.">
+</picture>
+<!-- AGENT-READABLE DIAGRAM SUMMARY: The road ahead
+- Layer / Section 1: Agent hosts & harnesses. OpenAI Codex (Supported), DeepSeek Harness (In Development), Claude Code (Planned), Grok Build (Planned), Google Antigravity (In Development).
+- Layer / Section 2: Research orchestration. VeriCAE (Released). Verifiable Goal-Driven CAE research. Hypotheses · evidence · independent review.
+- Layer / Section 3: Execution platforms. AbqJobPilot (Released), AnsJobPilot (Planned), COMSOL MCP Agent (Planned). Each is labeled "MCP execution platform".
+- Layer / Section 4: CAE solvers. Abaqus (Integration Available), Ansys (Planned), COMSOL Multiphysics (Planned).
+- Key relationships: All five hosts point to VeriCAE. The solid existing route is OpenAI Codex → VeriCAE → AbqJobPilot → Abaqus. The four other host links are dashed roadmap links, as are VeriCAE → AnsJobPilot → Ansys and VeriCAE → COMSOL MCP Agent → COMSOL Multiphysics.
+- Scope / Boundary note: Integration maturity uses Available, In development, and Planned. The diagram ends at CAE solvers. No separate boundary statement is shown.
+-->
 
 ### Research Projects
 
