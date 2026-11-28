@@ -8,22 +8,10 @@
 
 *Turning CAE into a virtual laboratory for AI-driven scientific discovery.*
 
-<table align="center">
-  <thead>
-    <tr>
-      <th align="center" width="220">Goal-Driven</th>
-      <th align="center" width="220">Agent-Led</th>
-      <th align="center" width="220">Verifiable</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center" width="33.33%">Human-defined objectives</td>
-      <td align="center" width="33.33%">AI-led investi&shy;gation</td>
-      <td align="center" width="33.33%">Evidence-based findings</td>
-    </tr>
-  </tbody>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/vericae/images/hero-principles/hero-principles-en-dark.svg#github">
+  <img src="docs/vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="Goal-Driven: Human-defined objectives. Agent-Led: Multi-agent investigation. Verifiable: Independently verified findings.">
+</picture>
 
 **English** · [简体中文](README_CN.md)
 
