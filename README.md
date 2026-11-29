@@ -122,21 +122,7 @@ For example, ask: *"Plan a cantilever tip-displacement study. Identify the refer
 
 [Full installation instructions](docs/INSTALL.md) · [Compatibility and requirements](docs/COMPATIBILITY.md) · [Offline numerical replay — no Abaqus required](docs/vericae/demo/README.md)
 
-## 4. Development & Contributors
-
-<p align="center">
-  <a href="https://github.com/BrunelXian">
-    <img src="https://avatars.githubusercontent.com/u/43325767?v=4&amp;s=120" width="72" height="72" alt="BrunelXian"><br>
-    <strong>@BrunelXian</strong>
-  </a><br>
-  VeriCAE founder, system architect and maintainer
-</p>
-
-ChatGPT and Codex assist development. The maintainer sets the research direction and reviews changes for acceptance.
-
-Contributions, independent reproductions and research collaborations are welcome. VeriCAE is licensed under [Apache-2.0](LICENSE); the companion AbqJobPilot project uses MIT.
-
-## 5. Roadmap
+## 4. Development Roadmap
 
 VeriCAE aims to make goal-driven CAE research less dependent on any single agent host or simulation platform, while continuously improving research autonomy, reproducibility and independent verification.
 
@@ -164,3 +150,17 @@ The development of VeriCAE is informed by ongoing research in computational mech
 *These projects inform the ongoing development and intended research applications of VeriCAE.*
 
 [Q&A](docs/vericae/RESEARCH-AGENDA.md) · [Integration & Compatibility](docs/COMPATIBILITY.md)
+
+## 5. Developers & Contributors
+
+<p align="center">
+  <a href="https://github.com/BrunelXian">
+    <img src="https://avatars.githubusercontent.com/u/43325767?v=4&amp;s=120" width="72" height="72" alt="BrunelXian"><br>
+    <strong>@BrunelXian</strong>
+  </a><br>
+  VeriCAE founder, system architect and maintainer
+</p>
+
+ChatGPT and Codex assist development. The maintainer sets the research direction and reviews changes for acceptance.
+
+Contributions, independent reproductions and research collaborations are welcome. VeriCAE is licensed under [Apache-2.0](LICENSE); the companion AbqJobPilot project uses MIT.
