@@ -161,16 +161,27 @@ The development of VeriCAE is informed by ongoing research in computational mech
 
 [Q&A](docs/vericae/RESEARCH-AGENDA.md) · [Integration & Compatibility](docs/COMPATIBILITY.md)
 
-## 5. Developers & Contributors
+## 5. Team & Contributors
 
 <p align="center">
-  <a href="https://github.com/BrunelXian">
-    <img src="https://avatars.githubusercontent.com/u/43325767?v=4&amp;s=120" width="72" height="72" alt="BrunelXian"><br>
-    <strong>@BrunelXian</strong>
-  </a><br>
-  VeriCAE founder, system architect and maintainer
+  <a href="https://github.com/BrunelXian"><img src="docs/vericae/images/team-profiles.svg#founder" width="48%" alt="@BrunelXian — Founder, System Architect &amp; Maintainer, Brunel University of London"></a>
+  <a href="https://www.brunel.ac.uk/people/bin-wang"><img src="docs/vericae/images/team-profiles.svg#academic-guidance" width="48%" alt="Dr Bin Wang — Academic Guidance &amp; Research Advice, Brunel University of London"></a>
 </p>
 
-ChatGPT and Codex assist development. The maintainer sets the research direction and reviews changes for acceptance.
+### Join the project
 
-Contributions, independent reproductions and research collaborations are welcome. VeriCAE is licensed under [Apache-2.0](LICENSE); the companion AbqJobPilot project uses MIT.
+VeriCAE welcomes researchers, engineers and developers interested in advancing agent-led, verifiable computational research.
+
+You are welcome to:
+
+- Contribute to the development of VeriCAE and its CAE integrations.
+- Share research applications, case studies and experimental workflows.
+- Contribute numerical models, reproducible benchmarks and validation methods.
+- Explore new scientific questions and collaborative research opportunities.
+- Share feedback, suggestions and ideas for future development.
+
+Whether you are developing new capabilities, conducting scientific research or simply sharing your experience, your contribution is welcome.
+
+Feel free to [open an issue](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/issues) or [submit a pull request](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/pulls).
+
+VeriCAE is licensed under [Apache-2.0](LICENSE); the companion AbqJobPilot project uses MIT.
