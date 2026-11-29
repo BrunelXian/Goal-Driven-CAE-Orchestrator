@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/vericae/images/vericae-logo.svg" alt="VeriCAE のロゴ：有限要素メッシュと検証を表すチェックマーク" width="96" height="96">
+<img src="../vericae/images/vericae-logo.svg" alt="VeriCAE のロゴ：有限要素メッシュと検証を表すチェックマーク" width="96" height="96">
 
 # VeriCAE
 
@@ -9,23 +9,23 @@
 *CAE を、AI による科学的発見のための仮想実験室へ。*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/vericae/images/hero-principles/hero-principles-en-dark.svg#github">
-  <img src="docs/vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="目標駆動：人が研究目標を設定。エージェント主導：複数のエージェントが協働して調査。検証可能性：研究結果を独立に検証。">
+  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-en-dark.svg#github">
+  <img src="../vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="目標駆動：人が研究目標を設定。エージェント主導：複数のエージェントが協働して調査。検証可能性：研究結果を独立に検証。">
 </picture>
 
-[English](README.md) · [简体中文](README_CN.md) · **日本語** · [Deutsch](README_DE.md) · [Français](README_FR.md)
+[English](../../README.md) · [简体中文](README_CN.md) · **日本語** · [Deutsch](README_DE.md) · [Français](README_FR.md)
 
-[![プロジェクト — 研究用ソフトウェア](https://img.shields.io/badge/Project-Research%20Software-386597)](product/vericae/vericae-research/README.md)
-[![ワークフロー — 目標駆動](https://img.shields.io/badge/Workflow-Goal--Driven-237468)](ENGINE.md#research-decisions)
-[![実行環境 — Codex ネイティブ](https://img.shields.io/badge/Runtime-Codex%20Native-70599C)](ENGINE.md#connection-and-recovery)
-[![インターフェース — MCP](https://img.shields.io/badge/Interface-MCP-286E86)](product/vericae/vericae-research/references/mcp-runtime-verification.md)
+[![プロジェクト — 研究用ソフトウェア](https://img.shields.io/badge/Project-Research%20Software-386597)](../../product/vericae/vericae-research/README.md)
+[![ワークフロー — 目標駆動](https://img.shields.io/badge/Workflow-Goal--Driven-237468)](../ENGINE.md#research-decisions)
+[![実行環境 — Codex ネイティブ](https://img.shields.io/badge/Runtime-Codex%20Native-70599C)](../ENGINE.md#connection-and-recovery)
+[![インターフェース — MCP](https://img.shields.io/badge/Interface-MCP-286E86)](../../product/vericae/vericae-research/references/mcp-runtime-verification.md)
 <br>
-[![リリース — v1.0.0](https://img.shields.io/badge/Release-v1.0.0-365E94)](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/tag/v1.0.0)
-[![ライセンス — Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-96536E)](LICENSE)
+[![リリース — v1.0.0](https://img.shields.io/badge/Release-v1.0.0-365E94)](https://github.com/BrunelXian/VeriCAE/releases/tag/v1.0.0)
+[![ライセンス — Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-96536E)](../../LICENSE)
 [![実行基盤 — AbqJobPilot](https://img.shields.io/badge/Execution-AbqJobPilot-97562F)](https://github.com/BrunelXian/AbqJobPilot)
-[![ソルバー — Abaqus](https://img.shields.io/badge/Solver-Abaqus-75612A)](docs/vericae/INT-001.md "Abaqus を用いた軸力棒の過去の検証事例")
+[![ソルバー — Abaqus](https://img.shields.io/badge/Solver-Abaqus-75612A)](../vericae/INT-001.md "Abaqus を用いた軸力棒の過去の検証事例")
 
-[リリースをダウンロード](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/tag/v1.0.0) · [ドキュメント一覧](docs/README.md) · [ソースコードを見る](product/vericae/)
+[リリースをダウンロード](https://github.com/BrunelXian/VeriCAE/releases/latest) · [ドキュメント一覧](../README.md) · [ソースコードを見る](../../product/vericae/)
 
 </div>
 
@@ -41,8 +41,8 @@ VeriCAE の工学的な基盤は **Verified-Model-First** です。研究課題�
 
 ### どのような研究に使えますか？
 
-<a href="./docs/vericae/images/01-applications/01-applications-ja-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-ja-light.svg" alt="VeriCAE の四つの研究テーマ：科学的発見、パラメータの逆同定、設計・プロセスの最適化、逐次意思決定。"></a>
-<a href="./docs/vericae/images/01-applications/01-applications-ja-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-ja-dark.svg" alt="VeriCAE の四つの研究テーマ：科学的発見、パラメータの逆同定、設計・プロセスの最適化、逐次意思決定。"></a>
+<a href="../vericae/images/01-applications/01-applications-ja-light.svg#gh-light-mode-only"><img src="../vericae/images/01-applications/01-applications-ja-light.svg" alt="VeriCAE の四つの研究テーマ：科学的発見、パラメータの逆同定、設計・プロセスの最適化、逐次意思決定。"></a>
+<a href="../vericae/images/01-applications/01-applications-ja-dark.svg#gh-dark-mode-only"><img src="../vericae/images/01-applications/01-applications-ja-dark.svg" alt="VeriCAE の四つの研究テーマ：科学的発見、パラメータの逆同定、設計・プロセスの最適化、逐次意思決定。"></a>
 <!-- AGENT-READABLE DIAGRAM SUMMARY: VeriCAE research directions
 - Card 01: Scientific Discovery. Why? Example: Agent-led discovery of physical laws and counterexamples. A question mark highlights the force–displacement curve that peaks and turns downward.
 - Card 02: Inverse Identification. What is it? Example: Small-punch constitutive calibration. Test observations and a model curve share the force–travel axes.
@@ -50,7 +50,7 @@ VeriCAE の工学的な基盤は **Verified-Model-First** です。研究課題�
 - Card 04: Sequential Decision-Making. What to do next? Example: Laser deposition scan-path learning. The agent sends an action to the CAE environment and receives physical feedback.
 -->
 
-*研究テーマの例です。[現在の検証範囲を見る](docs/COMPATIBILITY.md#what-has-been-verified)。*
+*研究テーマの例です。[現在の検証範囲を見る](../COMPATIBILITY.md#what-has-been-verified)。*
 
 <br>
 
@@ -58,8 +58,8 @@ VeriCAE の工学的な基盤は **Verified-Model-First** です。研究課題�
 
 VeriCAE では、人が設定した研究目標のもとで AI エージェントのチームが継続的に協働します。チームは仮説を吟味し、数値実験を設計して物理的な根拠を検討し、反復を重ねながら研究方針を調整します。
 
-<a href="./docs/vericae/images/02-architecture/02-architecture-ja-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/02-architecture/02-architecture-ja-light.svg" alt="研究者は目標を定め、節目ごとに結果を確認します。Main Agent は三つの専門エージェントを調整し、結果を総合して研究を継続するか方針を見直すかを決めます。数値実験には AbqJobPilot と Abaqus を用います。"></a>
-<a href="./docs/vericae/images/02-architecture/02-architecture-ja-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/02-architecture/02-architecture-ja-dark.svg" alt="研究者は目標を定め、節目ごとに結果を確認します。Main Agent は三つの専門エージェントを調整し、結果を総合して研究を継続するか方針を見直すかを決めます。数値実験には AbqJobPilot と Abaqus を用います。"></a>
+<a href="../vericae/images/02-architecture/02-architecture-ja-light.svg#gh-light-mode-only"><img src="../vericae/images/02-architecture/02-architecture-ja-light.svg" alt="研究者は目標を定め、節目ごとに結果を確認します。Main Agent は三つの専門エージェントを調整し、結果を総合して研究を継続するか方針を見直すかを決めます。数値実験には AbqJobPilot と Abaqus を用います。"></a>
+<a href="../vericae/images/02-architecture/02-architecture-ja-dark.svg#gh-dark-mode-only"><img src="../vericae/images/02-architecture/02-architecture-ja-dark.svg" alt="研究者は目標を定め、節目ごとに結果を確認します。Main Agent は三つの専門エージェントを調整し、結果を総合して研究を継続するか方針を見直すかを決めます。数値実験には AbqJobPilot と Abaqus を用います。"></a>
 <!-- AGENT-READABLE DIAGRAM SUMMARY: Inside the virtual laboratory
 - Researcher → Main Agent: human-defined objective; question, scope and constraints.
 - Research team: persistent multi-agent collaboration. Main exchanges bounded tasks and returned findings with each specialist. CAE Agent produces simulation-ready models, Results Agent produces scientific observations, and Independent Validation Agent provides an independent assessment.
@@ -85,7 +85,7 @@ VeriCAE では、科学的な推論と計算の実行を分けて扱います。
 
 両システムは MCP を介して通信します。現在の実装では、エージェント間の協働に Codex ネイティブの会話を用います。
 
-[技術アーキテクチャ](ENGINE.md) · [工学分野の事例研究](docs/vericae/ENGINEERING-CASE-STUDY.md) · [検証状況](docs/COMPATIBILITY.md)
+[技術アーキテクチャ](../ENGINE.md) · [工学分野の事例研究](../vericae/ENGINEERING-CASE-STUDY.md) · [検証状況](../COMPATIBILITY.md)
 
 <details>
 <summary><strong>リポジトリ構成</strong></summary>
@@ -112,7 +112,7 @@ VeriCAE は現在 Codex Desktop で動作します。数値実験を行うには
 
 ### VeriCAE をインストールする
 
-[最新リリース](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/latest)から VeriCAE をダウンロードします。
+[最新リリース](https://github.com/BrunelXian/VeriCAE/releases/latest)から VeriCAE をダウンロードします。
 
 Codex を開き、次のプロンプトを貼り付けてください。
 
@@ -120,7 +120,7 @@ Codex を開き、次のプロンプトを貼り付けてください。
 ダウンロード済みのリリースパッケージから VeriCAE をインストールしてください。
 
 GitHub リポジトリ：
-https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator
+https://github.com/BrunelXian/VeriCAE
 
 公式のインストール手順に従い、三つの研究スキルがすべて利用できることを確認してください。
 ```
@@ -135,7 +135,7 @@ https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator
 
 調べたいことを、そのまま Codex に伝えてください。例えば、*「VeriCAE を使って、切欠きの形状が片持ちはりの剛性に及ぼす影響を調べてください。」*
 
-[インストールガイド](docs/INSTALL.md) · [互換性と動作要件](docs/COMPATIBILITY.md)
+[インストールガイド](../INSTALL.md) · [互換性と動作要件](../COMPATIBILITY.md)
 
 <br>
 
@@ -143,8 +143,8 @@ https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator
 
 VeriCAE は、目標駆動型の CAE 研究が特定のエージェントホストやシミュレーション基盤に依存する度合いを抑え、研究の自律性と再現性を高めるとともに、独立した検証を継続的に改善することを目指しています。
 
-<a href="./docs/vericae/images/03-roadmap/03-roadmap-ja-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/03-roadmap/03-roadmap-ja-light.svg" alt="VeriCAE はエージェントホストと CAE ソルバーを結びます。現在の経路は OpenAI Codex から VeriCAE と AbqJobPilot を経て Abaqus に至ります。ANSYS と COMSOL Multiphysics との連携は今後の計画に含まれます。"></a>
-<a href="./docs/vericae/images/03-roadmap/03-roadmap-ja-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/03-roadmap/03-roadmap-ja-dark.svg" alt="VeriCAE はエージェントホストと CAE ソルバーを結びます。現在の経路は OpenAI Codex から VeriCAE と AbqJobPilot を経て Abaqus に至ります。ANSYS と COMSOL Multiphysics との連携は今後の計画に含まれます。"></a>
+<a href="../vericae/images/03-roadmap/03-roadmap-ja-light.svg#gh-light-mode-only"><img src="../vericae/images/03-roadmap/03-roadmap-ja-light.svg" alt="VeriCAE はエージェントホストと CAE ソルバーを結びます。現在の経路は OpenAI Codex から VeriCAE と AbqJobPilot を経て Abaqus に至ります。ANSYS と COMSOL Multiphysics との連携は今後の計画に含まれます。"></a>
+<a href="../vericae/images/03-roadmap/03-roadmap-ja-dark.svg#gh-dark-mode-only"><img src="../vericae/images/03-roadmap/03-roadmap-ja-dark.svg" alt="VeriCAE はエージェントホストと CAE ソルバーを結びます。現在の経路は OpenAI Codex から VeriCAE と AbqJobPilot を経て Abaqus に至ります。ANSYS と COMSOL Multiphysics との連携は今後の計画に含まれます。"></a>
 
 <!-- AGENT-READABLE DIAGRAM SUMMARY: The road ahead
 - Layer / Section 1: Agent hosts & harnesses. OpenAI Codex (Supported), DeepSeek Harness (In Development), Claude Code (Planned), Grok Build (Planned), Google Antigravity (In Development).
@@ -166,15 +166,15 @@ VeriCAE は、目標駆動型の CAE 研究が特定のエージェントホス�
 
 *これらのプロジェクトで得た知見を、VeriCAE の継続的な開発と今後の研究応用に生かしています。*
 
-[今後の研究課題](docs/vericae/RESEARCH-AGENDA.md) · [Q&A](docs/vericae/QA.md) · [連携と互換性](docs/COMPATIBILITY.md)
+[今後の研究課題](../vericae/RESEARCH-AGENDA.md) · [Q&A](../vericae/QA.md) · [連携と互換性](../COMPATIBILITY.md)
 
 <br>
 
 ## 5. 開発者・コントリビューター
 
 <p align="center">
-  <a href="https://github.com/BrunelXian"><img src="docs/vericae/images/team-profiles.svg#founder" width="48%" alt="@BrunelXian — 創設者、システム設計者、メンテナー。Brunel University of London"></a>
-  <a href="https://www.brunel.ac.uk/people/bin-wang"><img src="docs/vericae/images/team-profiles.svg#academic-guidance" width="48%" alt="Dr Bin Wang — 学術指導と研究に関する助言。Brunel University of London"></a>
+  <a href="https://github.com/BrunelXian"><img src="../vericae/images/team-profiles.svg#founder" width="48%" alt="@BrunelXian — 創設者、システム設計者、メンテナー。Brunel University of London"></a>
+  <a href="https://www.brunel.ac.uk/people/bin-wang"><img src="../vericae/images/team-profiles.svg#academic-guidance" width="48%" alt="Dr Bin Wang — 学術指導と研究に関する助言。Brunel University of London"></a>
 </p>
 
 ### プロジェクトに参加する
@@ -191,6 +191,6 @@ VeriCAE は、エージェントが主導する検証可能な計算研究の発
 
 新機能の開発、研究への活用、経験の共有など、さまざまな形での貢献を歓迎します。
 
-お気軽に [Issue を作成](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/issues)するか、[Pull Request を送信](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/pulls)してください。
+お気軽に [Issue を作成](https://github.com/BrunelXian/VeriCAE/issues)するか、[Pull Request を送信](https://github.com/BrunelXian/VeriCAE/pulls)してください。
 
-VeriCAE のライセンスは [Apache-2.0](LICENSE)、関連プロジェクト AbqJobPilot のライセンスは MIT です。
+VeriCAE のライセンスは [Apache-2.0](../../LICENSE)、関連プロジェクト AbqJobPilot のライセンスは MIT です。

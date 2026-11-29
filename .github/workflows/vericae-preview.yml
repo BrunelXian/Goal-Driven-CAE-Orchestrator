@@ -4,14 +4,14 @@ on:
   pull_request:
     paths:
       - README.md
-      - docs/vericae/**
+      - docs/**
       - product/vericae/**
       - .github/workflows/vericae-preview.yml
   push:
     branches: [main]
     paths:
       - README.md
-      - docs/vericae/**
+      - docs/**
       - product/vericae/**
       - .github/workflows/vericae-preview.yml
   workflow_dispatch:

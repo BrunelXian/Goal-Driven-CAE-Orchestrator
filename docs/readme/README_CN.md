@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/vericae/images/vericae-logo.svg" alt="VeriCAE 标志：有限元网格与验证标记" width="96" height="96">
+<img src="../vericae/images/vericae-logo.svg" alt="VeriCAE 标志：有限元网格与验证标记" width="96" height="96">
 
 # VeriCAE
 
@@ -9,23 +9,23 @@
 *让 CAE 成为 AI 驱动科学发现的虚拟实验室。*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/vericae/images/hero-principles/hero-principles-en-dark.svg#github">
-  <img src="docs/vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="目标驱动：由人设定研究目标。智能体主导：多个智能体协同研究。可验证：研究结论接受独立验证。">
+  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-en-dark.svg#github">
+  <img src="../vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="目标驱动：由人设定研究目标。智能体主导：多个智能体协同研究。可验证：研究结论接受独立验证。">
 </picture>
 
-[English](README.md) · **简体中文** · [日本語](README_JA.md) · [Deutsch](README_DE.md) · [Français](README_FR.md)
+[English](../../README.md) · **简体中文** · [日本語](README_JA.md) · [Deutsch](README_DE.md) · [Français](README_FR.md)
 
-[![项目 — 科研软件](https://img.shields.io/badge/Project-Research%20Software-386597)](product/vericae/vericae-research/README.md)
-[![工作流 — 目标驱动](https://img.shields.io/badge/Workflow-Goal--Driven-237468)](ENGINE.md#research-decisions)
-[![运行环境 — Codex 原生](https://img.shields.io/badge/Runtime-Codex%20Native-70599C)](ENGINE.md#connection-and-recovery)
-[![接口 — MCP](https://img.shields.io/badge/Interface-MCP-286E86)](product/vericae/vericae-research/references/mcp-runtime-verification.md)
+[![项目 — 科研软件](https://img.shields.io/badge/Project-Research%20Software-386597)](../../product/vericae/vericae-research/README.md)
+[![工作流 — 目标驱动](https://img.shields.io/badge/Workflow-Goal--Driven-237468)](../ENGINE.md#research-decisions)
+[![运行环境 — Codex 原生](https://img.shields.io/badge/Runtime-Codex%20Native-70599C)](../ENGINE.md#connection-and-recovery)
+[![接口 — MCP](https://img.shields.io/badge/Interface-MCP-286E86)](../../product/vericae/vericae-research/references/mcp-runtime-verification.md)
 <br>
-[![发行版本 — v1.0.0](https://img.shields.io/badge/Release-v1.0.0-365E94)](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/tag/v1.0.0)
-[![许可证 — Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-96536E)](LICENSE)
+[![发行版本 — v1.0.0](https://img.shields.io/badge/Release-v1.0.0-365E94)](https://github.com/BrunelXian/VeriCAE/releases/tag/v1.0.0)
+[![许可证 — Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-96536E)](../../LICENSE)
 [![执行平台 — AbqJobPilot](https://img.shields.io/badge/Execution-AbqJobPilot-97562F)](https://github.com/BrunelXian/AbqJobPilot)
-[![求解器 — Abaqus](https://img.shields.io/badge/Solver-Abaqus-75612A)](docs/vericae/INT-001.md "Abaqus 轴向受力杆历史验证案例")
+[![求解器 — Abaqus](https://img.shields.io/badge/Solver-Abaqus-75612A)](../vericae/INT-001.md "Abaqus 轴向受力杆历史验证案例")
 
-[下载发行包](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/tag/v1.0.0) · [文档索引](docs/README.md) · [浏览源码](product/vericae/)
+[下载发行包](https://github.com/BrunelXian/VeriCAE/releases/latest) · [文档索引](../README.md) · [浏览源码](../../product/vericae/)
 
 </div>
 
@@ -41,8 +41,8 @@ VeriCAE 的工程基础是 **Verified-Model-First**。开展科学探索之前�
 
 ### 可以研究哪些问题？
 
-<a href="./docs/vericae/images/01-applications/01-applications-zh-CN-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-zh-CN-light.svg" alt="VeriCAE 的四个研究方向：科学发现、参数反演、设计与工艺优化，以及序贯决策。"></a>
-<a href="./docs/vericae/images/01-applications/01-applications-zh-CN-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-zh-CN-dark.svg" alt="VeriCAE 的四个研究方向：科学发现、参数反演、设计与工艺优化，以及序贯决策。"></a>
+<a href="../vericae/images/01-applications/01-applications-zh-CN-light.svg#gh-light-mode-only"><img src="../vericae/images/01-applications/01-applications-zh-CN-light.svg" alt="VeriCAE 的四个研究方向：科学发现、参数反演、设计与工艺优化，以及序贯决策。"></a>
+<a href="../vericae/images/01-applications/01-applications-zh-CN-dark.svg#gh-dark-mode-only"><img src="../vericae/images/01-applications/01-applications-zh-CN-dark.svg" alt="VeriCAE 的四个研究方向：科学发现、参数反演、设计与工艺优化，以及序贯决策。"></a>
 <!-- AGENT-READABLE DIAGRAM SUMMARY: VeriCAE research directions
 - Card 01: Scientific Discovery. Why? Example: Agent-led discovery of physical laws and counterexamples. A question mark highlights the force–displacement curve that peaks and turns downward.
 - Card 02: Inverse Identification. What is it? Example: Small-punch constitutive calibration. Test observations and a model curve share the force–travel axes.
@@ -50,7 +50,7 @@ VeriCAE 的工程基础是 **Verified-Model-First**。开展科学探索之前�
 - Card 04: Sequential Decision-Making. What to do next? Example: Laser deposition scan-path learning. The agent sends an action to the CAE environment and receives physical feedback.
 -->
 
-*以上为研究方向示例。[查看当前验证范围](docs/COMPATIBILITY.md#what-has-been-verified)。*
+*以上为研究方向示例。[查看当前验证范围](../COMPATIBILITY.md#what-has-been-verified)。*
 
 <br>
 
@@ -58,8 +58,8 @@ VeriCAE 的工程基础是 **Verified-Model-First**。开展科学探索之前�
 
 VeriCAE 围绕研究者设定的目标，组织一支持续协作的 AI 智能体团队。团队探究假设、设计数值实验、审视物理证据，并在多轮迭代中调整研究策略。
 
-<a href="./docs/vericae/images/02-architecture/02-architecture-zh-CN-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/02-architecture/02-architecture-zh-CN-light.svg" alt="研究者设定目标并进行阶段性评审。Main Agent 协调三个专业智能体，综合研究结果，再决定继续研究或调整方向。数值实验通过 AbqJobPilot 和 Abaqus 进行。"></a>
-<a href="./docs/vericae/images/02-architecture/02-architecture-zh-CN-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/02-architecture/02-architecture-zh-CN-dark.svg" alt="研究者设定目标并进行阶段性评审。Main Agent 协调三个专业智能体，综合研究结果，再决定继续研究或调整方向。数值实验通过 AbqJobPilot 和 Abaqus 进行。"></a>
+<a href="../vericae/images/02-architecture/02-architecture-zh-CN-light.svg#gh-light-mode-only"><img src="../vericae/images/02-architecture/02-architecture-zh-CN-light.svg" alt="研究者设定目标并进行阶段性评审。Main Agent 协调三个专业智能体，综合研究结果，再决定继续研究或调整方向。数值实验通过 AbqJobPilot 和 Abaqus 进行。"></a>
+<a href="../vericae/images/02-architecture/02-architecture-zh-CN-dark.svg#gh-dark-mode-only"><img src="../vericae/images/02-architecture/02-architecture-zh-CN-dark.svg" alt="研究者设定目标并进行阶段性评审。Main Agent 协调三个专业智能体，综合研究结果，再决定继续研究或调整方向。数值实验通过 AbqJobPilot 和 Abaqus 进行。"></a>
 <!-- AGENT-READABLE DIAGRAM SUMMARY: Inside the virtual laboratory
 - Researcher → Main Agent: human-defined objective; question, scope and constraints.
 - Research team: persistent multi-agent collaboration. Main exchanges bounded tasks and returned findings with each specialist. CAE Agent produces simulation-ready models, Results Agent produces scientific observations, and Independent Validation Agent provides an independent assessment.
@@ -85,7 +85,7 @@ VeriCAE 将科学推理与计算执行分开处理。
 
 两个系统通过 MCP 通信。当前实现使用 Codex 原生对话开展多智能体协作。
 
-[技术架构](ENGINE.md) · [工程案例](docs/vericae/ENGINEERING-CASE-STUDY.md) · [验证状态](docs/COMPATIBILITY.md)
+[技术架构](../ENGINE.md) · [工程案例](../vericae/ENGINEERING-CASE-STUDY.md) · [验证状态](../COMPATIBILITY.md)
 
 <details>
 <summary><strong>仓库结构</strong></summary>
@@ -112,7 +112,7 @@ VeriCAE 当前运行于 Codex Desktop。开展数值实验需要已安装的 Aba
 
 ### 安装 VeriCAE
 
-从[最新发行版](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/latest)下载 VeriCAE。
+从[最新发行版](https://github.com/BrunelXian/VeriCAE/releases/latest)下载 VeriCAE。
 
 打开 Codex，粘贴以下提示词：
 
@@ -120,7 +120,7 @@ VeriCAE 当前运行于 Codex Desktop。开展数值实验需要已安装的 Aba
 从已下载的发行包安装 VeriCAE。
 
 GitHub 仓库：
-https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator
+https://github.com/BrunelXian/VeriCAE
 
 请按官方安装说明操作，并验证三项科研技能均可用。
 ```
@@ -135,7 +135,7 @@ https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator
 
 直接告诉 Codex 你想研究什么。例如：*“使用 VeriCAE 研究缺口几何形状如何影响悬臂梁的刚度。”*
 
-[安装指南](docs/INSTALL.md) · [兼容性与环境要求](docs/COMPATIBILITY.md)
+[安装指南](../INSTALL.md) · [兼容性与环境要求](../COMPATIBILITY.md)
 
 <br>
 
@@ -143,8 +143,8 @@ https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator
 
 VeriCAE 的目标是减少目标驱动的 CAE 研究对单一智能体宿主或仿真平台的依赖，持续提升研究的自主性、可复现性和独立验证能力。
 
-<a href="./docs/vericae/images/03-roadmap/03-roadmap-zh-CN-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/03-roadmap/03-roadmap-zh-CN-light.svg" alt="VeriCAE 连接智能体宿主与 CAE 求解器。现有路径从 OpenAI Codex 经 VeriCAE 和 AbqJobPilot 通向 Abaqus；ANSYS 和 COMSOL Multiphysics 已列入规划。"></a>
-<a href="./docs/vericae/images/03-roadmap/03-roadmap-zh-CN-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/03-roadmap/03-roadmap-zh-CN-dark.svg" alt="VeriCAE 连接智能体宿主与 CAE 求解器。现有路径从 OpenAI Codex 经 VeriCAE 和 AbqJobPilot 通向 Abaqus；ANSYS 和 COMSOL Multiphysics 已列入规划。"></a>
+<a href="../vericae/images/03-roadmap/03-roadmap-zh-CN-light.svg#gh-light-mode-only"><img src="../vericae/images/03-roadmap/03-roadmap-zh-CN-light.svg" alt="VeriCAE 连接智能体宿主与 CAE 求解器。现有路径从 OpenAI Codex 经 VeriCAE 和 AbqJobPilot 通向 Abaqus；ANSYS 和 COMSOL Multiphysics 已列入规划。"></a>
+<a href="../vericae/images/03-roadmap/03-roadmap-zh-CN-dark.svg#gh-dark-mode-only"><img src="../vericae/images/03-roadmap/03-roadmap-zh-CN-dark.svg" alt="VeriCAE 连接智能体宿主与 CAE 求解器。现有路径从 OpenAI Codex 经 VeriCAE 和 AbqJobPilot 通向 Abaqus；ANSYS 和 COMSOL Multiphysics 已列入规划。"></a>
 
 <!-- AGENT-READABLE DIAGRAM SUMMARY: The road ahead
 - Layer / Section 1: Agent hosts & harnesses. OpenAI Codex (Supported), DeepSeek Harness (In Development), Claude Code (Planned), Grok Build (Planned), Google Antigravity (In Development).
@@ -166,15 +166,15 @@ VeriCAE 的目标是减少目标驱动的 CAE 研究对单一智能体宿主或�
 
 *这些项目为 VeriCAE 的持续开发和预期科研应用提供参考。*
 
-[科研议程](docs/vericae/RESEARCH-AGENDA.md) · [问答](docs/vericae/QA.md) · [集成与兼容性](docs/COMPATIBILITY.md)
+[科研议程](../vericae/RESEARCH-AGENDA.md) · [问答](../vericae/QA.md) · [集成与兼容性](../COMPATIBILITY.md)
 
 <br>
 
 ## 5. 开发者与贡献者
 
 <p align="center">
-  <a href="https://github.com/BrunelXian"><img src="docs/vericae/images/team-profiles.svg#founder" width="48%" alt="@BrunelXian — 创始人、系统架构师及维护者，伦敦布鲁内尔大学"></a>
-  <a href="https://www.brunel.ac.uk/people/bin-wang"><img src="docs/vericae/images/team-profiles.svg#academic-guidance" width="48%" alt="Dr Bin Wang — 学术指导与科研建议，伦敦布鲁内尔大学"></a>
+  <a href="https://github.com/BrunelXian"><img src="../vericae/images/team-profiles.svg#founder" width="48%" alt="@BrunelXian — 创始人、系统架构师及维护者，伦敦布鲁内尔大学"></a>
+  <a href="https://www.brunel.ac.uk/people/bin-wang"><img src="../vericae/images/team-profiles.svg#academic-guidance" width="48%" alt="Dr Bin Wang — 学术指导与科研建议，伦敦布鲁内尔大学"></a>
 </p>
 
 ### 参与项目
@@ -191,6 +191,6 @@ VeriCAE 的目标是减少目标驱动的 CAE 研究对单一智能体宿主或�
 
 无论是开发新功能、开展科研，还是分享实践经验，我们都欢迎你的参与。
 
-欢迎[提出 Issue](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/issues) 或[提交 Pull Request](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/pulls)。
+欢迎[提出 Issue](https://github.com/BrunelXian/VeriCAE/issues) 或[提交 Pull Request](https://github.com/BrunelXian/VeriCAE/pulls)。
 
-VeriCAE 采用 [Apache-2.0](LICENSE) 许可证，配套项目 AbqJobPilot 采用 MIT 许可证。
+VeriCAE 采用 [Apache-2.0](../../LICENSE) 许可证，配套项目 AbqJobPilot 采用 MIT 许可证。

@@ -13,19 +13,19 @@
   <img src="docs/vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="Goal-Driven: Human-defined objectives. Agent-Led: Multi-agent investigation. Verifiable: Independently verified findings.">
 </picture>
 
-**English** · [简体中文](README_CN.md) · [日本語](README_JA.md) · [Deutsch](README_DE.md) · [Français](README_FR.md)
+**English** · [简体中文](docs/readme/README_CN.md) · [日本語](docs/readme/README_JA.md) · [Deutsch](docs/readme/README_DE.md) · [Français](docs/readme/README_FR.md)
 
 [![Project — Research Software](https://img.shields.io/badge/Project-Research%20Software-386597)](product/vericae/vericae-research/README.md)
-[![Workflow — Goal-Driven](https://img.shields.io/badge/Workflow-Goal--Driven-237468)](ENGINE.md#research-decisions)
-[![Runtime — Codex Native](https://img.shields.io/badge/Runtime-Codex%20Native-70599C)](ENGINE.md#connection-and-recovery)
+[![Workflow — Goal-Driven](https://img.shields.io/badge/Workflow-Goal--Driven-237468)](docs/ENGINE.md#research-decisions)
+[![Runtime — Codex Native](https://img.shields.io/badge/Runtime-Codex%20Native-70599C)](docs/ENGINE.md#connection-and-recovery)
 [![Interface — MCP](https://img.shields.io/badge/Interface-MCP-286E86)](product/vericae/vericae-research/references/mcp-runtime-verification.md)
 <br>
-[![Release — v1.0.0](https://img.shields.io/badge/Release-v1.0.0-365E94)](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/tag/v1.0.0)
+[![Release — v1.0.0](https://img.shields.io/badge/Release-v1.0.0-365E94)](https://github.com/BrunelXian/VeriCAE/releases/tag/v1.0.0)
 [![License — Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-96536E)](LICENSE)
 [![Execution — AbqJobPilot](https://img.shields.io/badge/Execution-AbqJobPilot-97562F)](https://github.com/BrunelXian/AbqJobPilot)
 [![Solver — Abaqus](https://img.shields.io/badge/Solver-Abaqus-75612A)](docs/vericae/INT-001.md "Historical Abaqus axial-bar verification")
 
-[Download release](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/tag/v1.0.0) · [Documentation index](docs/README.md) · [Explore source code](product/vericae/)
+[Download release](https://github.com/BrunelXian/VeriCAE/releases/latest) · [Documentation index](docs/README.md) · [Explore source code](product/vericae/)
 
 </div>
 
@@ -85,7 +85,7 @@ VeriCAE separates scientific reasoning from computational execution.
 
 The two systems communicate through MCP. The current implementation uses native Codex conversations for multi-agent collaboration.
 
-[Technical Architecture](ENGINE.md) · [Engineering Case Study](docs/vericae/ENGINEERING-CASE-STUDY.md) · [Verification Status](docs/COMPATIBILITY.md)
+[Technical Architecture](docs/ENGINE.md) · [Engineering Case Study](docs/vericae/ENGINEERING-CASE-STUDY.md) · [Verification Status](docs/COMPATIBILITY.md)
 
 <details>
 <summary><strong>Repository Structure</strong></summary>
@@ -112,7 +112,7 @@ VeriCAE currently runs on Codex Desktop and requires an existing Abaqus installa
 
 ### Install VeriCAE
 
-Download VeriCAE from the [latest release](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/latest).
+Download VeriCAE from the [latest release](https://github.com/BrunelXian/VeriCAE/releases/latest).
 
 Open Codex and paste the following prompt:
 
@@ -120,7 +120,7 @@ Open Codex and paste the following prompt:
 Install VeriCAE from the downloaded release package.
 
 GitHub repository:
-https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator
+https://github.com/BrunelXian/VeriCAE
 
 Follow the official installation instructions and verify that all three research skills are available.
 ```
@@ -191,6 +191,6 @@ You are welcome to:
 
 Whether you are developing new capabilities, conducting scientific research or simply sharing your experience, your contribution is welcome.
 
-Feel free to [open an issue](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/issues) or [submit a pull request](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/pulls).
+Feel free to [open an issue](https://github.com/BrunelXian/VeriCAE/issues) or [submit a pull request](https://github.com/BrunelXian/VeriCAE/pulls).
 
 VeriCAE is licensed under [Apache-2.0](LICENSE); the companion AbqJobPilot project uses MIT.
