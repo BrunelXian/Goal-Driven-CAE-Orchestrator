@@ -5,11 +5,11 @@
     "columnGap": 22,
     "rowGap": 22,
     "columns": 2,
-    "gridTop": 132,
+    "gridTop": 32,
     "padding": 24,
-    "headingBaseline": 41,
+    "headingBaseline": 46,
     "headingIndent": 44,
-    "questionBaseline": 88,
+    "questionBaseline": 84,
     "artTop": 109,
     "artWidth": 514,
     "artHeight": 137,
@@ -19,14 +19,13 @@
     "exampleGap": 25,
     "bottom": 22,
     "radius": 17,
+    "edgeBend": 6,
     "seed": 47
   },
   "type": {
-    "title": 48,
-    "subtitle": 24,
-    "heading": 27,
+    "heading": 34,
     "number": 21,
-    "question": 40,
+    "question": 26,
     "body": 19.5,
     "example": 19,
     "annotation": 16
@@ -88,7 +87,9 @@
     },
     {
       "id": "inverse",
-      "color": "blue"
+      "color": "blue",
+      "topEdgeBend": 4,
+      "cornerOffsets": {"topRight": 1.5}
     },
     {
       "id": "design",
@@ -96,7 +97,8 @@
     },
     {
       "id": "sequential",
-      "color": "violet"
+      "color": "violet",
+      "cornerOffsets": {"bottomLeft": -2}
     }
   ]
 }
