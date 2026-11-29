@@ -13,7 +13,7 @@
   <img src="docs/vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="Goal-Driven: Human-defined objectives. Agent-Led: Multi-agent investigation. Verifiable: Independently verified findings.">
 </picture>
 
-**English** · [简体中文](README_CN.md)
+**English** · [简体中文](README_CN.md) · [日本語](README_JA.md) · [Deutsch](README_DE.md) · [Français](README_FR.md)
 
 [![Project — Research Software](https://img.shields.io/badge/Project-Research%20Software-386597)](product/vericae/vericae-research/README.md)
 [![Workflow — Goal-Driven](https://img.shields.io/badge/Workflow-Goal--Driven-237468)](ENGINE.md#research-decisions)
