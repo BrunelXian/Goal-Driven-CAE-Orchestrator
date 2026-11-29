@@ -9,8 +9,8 @@
 *Faire de la CAE un laboratoire virtuel de découverte scientifique guidée par l’IA.*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-en-dark.svg#github">
-  <img src="../vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="Recherche par objectifs : l’humain fixe les objectifs. Recherche menée par les agents : plusieurs agents conduisent l’étude. Résultats vérifiables : les conclusions font l’objet d’une vérification indépendante.">
+  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-fr-dark.svg#github">
+  <img src="../vericae/images/hero-principles/hero-principles-fr-light.svg#github" width="744" alt="Par objectifs : les chercheurs fixent les objectifs. Par les agents : plusieurs agents mènent l’étude ensemble. Vérifiable : les résultats font l’objet d’une vérification indépendante.">
 </picture>
 
 [English](../../README.md) · [简体中文](README_CN.md) · [日本語](README_JA.md) · [Deutsch](README_DE.md) · **Français**
@@ -35,9 +35,9 @@
 
 VeriCAE est un cadre de recherche multi-agents open source conçu pour faire de l’ingénierie assistée par ordinateur (CAE), traditionnellement pilotée par l’humain, un laboratoire virtuel pour les agents d’IA.
 
-Les scientifiques définissent les objectifs de recherche sans avoir à prescrire chaque étape de simulation. Une équipe d’agents d’IA formule des hypothèses, conçoit des expériences numériques, évalue les éléments de preuve et décide des questions à explorer ensuite.
+VeriCAE associe une démarche **par objectifs** à une investigation menée **par les agents**. Les scientifiques définissent les objectifs de recherche sans avoir à prescrire chaque étape de simulation. Une équipe d’agents d’IA formule des hypothèses, conçoit des expériences numériques, évalue les éléments de preuve et décide des questions à explorer ensuite.
 
-Le principe **Verified-Model-First** constitue le socle technique de VeriCAE. L’exploration scientifique part de modèles de référence dont l’adéquation à la question posée a été vérifiée. Les conclusions s’appuient sur des éléments de preuve traçables et sont soumises à une vérification indépendante.
+Le principe **Verified-Model-First** constitue le socle technique de VeriCAE. L’exploration scientifique part de modèles de référence dont l’adéquation à la question posée a été vérifiée. Pour que chaque conclusion soit **vérifiable**, elle s’appuie sur des éléments de preuve traçables et fait l’objet d’une vérification indépendante.
 
 ### Quelles questions peut-on explorer ?
 

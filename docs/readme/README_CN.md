@@ -9,8 +9,8 @@
 *让 CAE 成为 AI 驱动科学发现的虚拟实验室。*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-en-dark.svg#github">
-  <img src="../vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="目标驱动：由人设定研究目标。智能体主导：多个智能体协同研究。可验证：研究结论接受独立验证。">
+  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-zh-CN-dark.svg#github">
+  <img src="../vericae/images/hero-principles/hero-principles-zh-CN-light.svg#github" width="744" alt="目标驱动：人类定义研究目标。智能体主导：多智能体协同探索。可验证：经独立验证的研究结论。">
 </picture>
 
 [English](../../README.md) · **简体中文** · [日本語](README_JA.md) · [Deutsch](README_DE.md) · [Français](README_FR.md)
@@ -35,9 +35,9 @@
 
 VeriCAE 是一个开源智能体科研框架，旨在将 CAE 从由人操作的仿真工具转变为 AI 智能体开展研究的虚拟实验室。
 
-研究者设定科学目标，无需逐步指定仿真流程。多个 AI 智能体协同提出假设、设计数值实验、评估证据，并决定下一步研究什么。
+在 VeriCAE 中，研究由**目标驱动**，由**智能体主导**。研究者设定科学目标，无需逐一指定仿真步骤。多个 AI 智能体协同提出假设、设计数值实验、评估证据，并据此决定下一步研究什么。
 
-VeriCAE 的工程基础是 **Verified-Model-First**。开展科学探索之前，先验证基准模型是否适用于当前研究问题。研究结论以可追溯的证据为依据，并接受独立验证。
+VeriCAE 的工程基础是 **Verified-Model-First**。开展科学探索之前，先验证基准模型是否适用于当前研究问题。为使研究结论**可验证**，每项结论都以可追溯的证据为依据，并接受独立验证。
 
 ### 可以研究哪些问题？
 

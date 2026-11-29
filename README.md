@@ -35,9 +35,9 @@
 
 VeriCAE is an open-source agentic research framework designed to transform CAE from a human-operated simulation tool into a virtual laboratory for AI agents.
 
-Instead of prescribing every simulation step, researchers define scientific objectives. A coordinated team of AI agents formulates hypotheses, designs numerical experiments, evaluates evidence and determines what to investigate next.
+The framework is **Goal-Driven** and **Agent-Led**: researchers define scientific objectives rather than prescribing every simulation step, while a coordinated team of AI agents formulates hypotheses, designs numerical experiments, evaluates evidence and determines what to investigate next.
 
-At the engineering foundation of VeriCAE is **Verified-Model-First**: scientific exploration is grounded in baseline models qualified for the research question. Scientific findings are supported by traceable evidence and subject to independent verification.
+At the engineering foundation of VeriCAE is **Verified-Model-First**: scientific exploration is grounded in baseline models qualified for the research question. To make scientific findings **Verifiable**, conclusions are supported by traceable evidence and subject to independent verification.
 
 ### What can you investigate?
 

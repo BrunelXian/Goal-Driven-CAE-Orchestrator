@@ -3,11 +3,56 @@ import { writeFileSync } from 'node:fs';
 
 const locales = {
   en: {
-    title: 'VeriCAE research principles',
+    title: 'VeriCAE core principles',
+    description: 'Goal-Driven: Human-defined objectives. Agent-Led: Multi-agent investigation. Verifiable: Independently verified findings.',
     principles: [
       { icon: 'target', name: 'Goal-Driven', lines: ['Human-defined', 'objectives'] },
       { icon: 'brain-circuit', name: 'Agent-Led', lines: ['Multi-agent', 'investigation'] },
       { icon: 'shield-check', name: 'Verifiable', lines: ['Independently', 'verified findings'] },
+    ],
+    joiner: ' ',
+  },
+  'zh-CN': {
+    title: 'VeriCAE 核心原则',
+    description: '目标驱动：人类定义研究目标。智能体主导：多智能体协同探索。可验证：经独立验证的研究结论。',
+    principles: [
+      { icon: 'target', name: '目标驱动', lines: ['人类定义', '研究目标'] },
+      { icon: 'brain-circuit', name: '智能体主导', lines: ['多智能体', '协同探索'] },
+      { icon: 'shield-check', name: '可验证', lines: ['经独立验证的', '研究结论'] },
+    ],
+    joiner: '',
+  },
+  ja: {
+    title: 'VeriCAE の基本原則',
+    narrowNameSize: 'min(16px, 3.9vw)',
+    description: '目標駆動：研究者が目標を定める。エージェント主導：複数のエージェントが協働して探究する。検証可能性：研究成果は独立した検証を経る。',
+    principles: [
+      { icon: 'target', name: '目標駆動', lines: ['研究者が定める', '目標'] },
+      { icon: 'brain-circuit', name: 'エージェント主導', lines: ['エージェントの', '共同探究'] },
+      { icon: 'shield-check', name: '検証可能性', lines: ['独立した検証を', '経た研究成果'] },
+    ],
+    joiner: '',
+  },
+  de: {
+    title: 'Grundprinzipien von VeriCAE',
+    narrowNameSize: 'min(16px, 3.9vw)',
+    description: 'Zielorientiert: Forschende setzen die Ziele. Agentengeleitet: Agenten forschen gemeinsam. Überprüfbar: Die Befunde werden unabhängig geprüft.',
+    principles: [
+      { icon: 'target', name: 'Zielorientiert', lines: ['Forschende', 'setzen Ziele'] },
+      { icon: 'brain-circuit', name: 'Agentengeleitet', lines: ['Forschung im', 'Agententeam'] },
+      { icon: 'shield-check', name: 'Überprüfbar', lines: ['Unabhängig', 'geprüfte Befunde'] },
+    ],
+    joiner: ' ',
+  },
+  fr: {
+    title: 'Principes de VeriCAE',
+    narrowNameSize: 'min(16px, 4.5vw)',
+    wideDescriptionSize: 'min(15px, 1.9vw)',
+    description: 'Par objectifs : les chercheurs fixent les objectifs. Par les agents : plusieurs agents mènent l’étude ensemble. Vérifiable : les résultats font l’objet d’une vérification indépendante.',
+    principles: [
+      { icon: 'target', name: 'Par objectifs', lines: ['Objectifs fixés', 'par l’humain'] },
+      { icon: 'brain-circuit', name: 'Par les agents', lines: ['Exploration', 'multi-agents'] },
+      { icon: 'shield-check', name: 'Vérifiable', lines: ['Résultats vérifiés', 'indépendamment'] },
     ],
     joiner: ' ',
   },
@@ -75,7 +120,6 @@ function renderSvg(language, copy, palette) {
   const symbolDefinitions = Object.entries(icons).map(([id, shapes]) =>
     `    <symbol id="${id}" viewBox="0 0 24 24">${shapes}</symbol>`
   ).join('\n');
-  const description = copy.principles.map(p => p.name + ': ' + p.lines.join(copy.joiner) + '.').join(' ');
   const columns = copy.principles.map(({icon, name, lines}, index) => {
     const wrapped = lines.map((line, row) =>
       `<tspan x="50%" y="${74 + 16 * row}">${escapeXml(line)}</tspan>`
@@ -92,9 +136,9 @@ function renderSvg(language, copy, palette) {
 
   // The host provides the width. An intrinsic height keeps the text legible on small screens.
   // #github lets embedded images follow the page palette even when it differs from the OS.
-  return `<svg xmlns="http://www.w3.org/2000/svg" id="github" lang="${escapeXml(language)}" width="100%" height="98" role="img" aria-labelledby="title desc">
+  return `<svg xmlns="http://www.w3.org/2000/svg" id="github" lang="${escapeXml(language)}" width="100%" height="98" role="img" aria-labelledby="title" aria-describedby="desc">
   <title id="title">${escapeXml(copy.title)}</title>
-  <desc id="desc">${escapeXml(description)}</desc>
+  <desc id="desc">${escapeXml(copy.description)}</desc>
   <metadata>${escapeXml(iconLicense)}</metadata>
   <style>
     :root { --ink: ${palette.ink}; --secondary: ${palette.secondary}; }
@@ -102,15 +146,14 @@ function renderSvg(language, copy, palette) {
     @media (prefers-color-scheme: dark) { :root:target { --ink: ${themes.dark.ink}; --secondary: ${themes.dark.secondary}; } }
     .principles { color: var(--ink); fill: currentColor; font-family: system-ui, sans-serif; text-anchor: middle; }
     .name { font-size: 19px; }
-    .description { fill: var(--secondary); font-size: 15px; }
+    .description { fill: var(--secondary); font-size: ${copy.wideDescriptionSize ?? 'min(15px, 2.15vw)'}; }
     .narrow { display: none; }
     @media (max-width: 660px) {
       .wide { display: none; }
       .narrow { display: inline; }
-      .name { font-size: 16px; }
-      .description { font-size: 13px; }
+      .name { font-size: ${copy.narrowNameSize ?? 'min(16px, 5.3vw)'}; }
+      .description { font-size: min(13px, 3.8vw); }
     }
-    @media (max-width: 315px) { .description { font-size: 12px; } }
   </style>
   <defs>
 ${symbolDefinitions}

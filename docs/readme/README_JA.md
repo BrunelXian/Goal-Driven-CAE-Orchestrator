@@ -9,8 +9,8 @@
 *CAE を、AI による科学的発見のための仮想実験室へ。*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-en-dark.svg#github">
-  <img src="../vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="目標駆動：人が研究目標を設定。エージェント主導：複数のエージェントが協働して調査。検証可能性：研究結果を独立に検証。">
+  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-ja-dark.svg#github">
+  <img src="../vericae/images/hero-principles/hero-principles-ja-light.svg#github" width="744" alt="目標駆動：研究者が目標を定める。エージェント主導：複数のエージェントが協働して探究する。検証可能性：研究成果は独立した検証を経る。">
 </picture>
 
 [English](../../README.md) · [简体中文](README_CN.md) · **日本語** · [Deutsch](README_DE.md) · [Français](README_FR.md)
@@ -35,9 +35,9 @@
 
 VeriCAE は、人が操作するシミュレーションツールとしての CAE を、AI エージェントが研究を行う仮想実験室へと発展させるためのオープンソースの研究フレームワークです。
 
-研究者はシミュレーションの手順を一つずつ指定する代わりに、科学的な目標を設定します。複数の AI エージェントが協働して仮説を立て、数値実験を設計し、得られた証拠を評価して、次に何を調べるかを決めます。
+VeriCAE は、**目標駆動**と**エージェント主導**の研究を支えます。研究者はシミュレーションの手順を一つずつ指定する代わりに、科学的な目標を設定します。AI エージェントのチームは連携して仮説を立て、数値実験を設計し、得られた証拠を評価して、次に何を調べるかを決めます。
 
-VeriCAE の工学的な基盤は **Verified-Model-First** です。研究課題への適合性を確認した基準モデルを出発点として探索を進めます。研究結果は追跡可能な証拠に基づき、独立した検証の対象となります。
+VeriCAE の工学的な基盤は **Verified-Model-First** です。研究課題への適合性を確認した基準モデルを出発点として探索を進めます。研究成果の**検証可能性**を確保するため、結論は追跡可能な証拠に基づき、独立した検証を受けます。
 
 ### どのような研究に使えますか？
 

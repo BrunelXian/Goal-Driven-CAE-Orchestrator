@@ -9,8 +9,8 @@
 *CAE als virtuelles Labor für KI-gestützte wissenschaftliche Entdeckungen.*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-en-dark.svg#github">
-  <img src="../vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="Zielorientiert: Der Mensch legt die Ziele fest. Agentengeleitet: Mehrere Agenten untersuchen die Fragestellung. Überprüfbar: Die Ergebnisse werden unabhängig geprüft.">
+  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-de-dark.svg#github">
+  <img src="../vericae/images/hero-principles/hero-principles-de-light.svg#github" width="744" alt="Zielorientiert: Forschende setzen die Ziele. Agentengeleitet: Agenten forschen gemeinsam. Überprüfbar: Die Befunde werden unabhängig geprüft.">
 </picture>
 
 [English](../../README.md) · [简体中文](README_CN.md) · [日本語](README_JA.md) · **Deutsch** · [Français](README_FR.md)
@@ -35,9 +35,9 @@
 
 VeriCAE ist ein quelloffenes, agentenbasiertes Forschungsframework. Es soll CAE von einem manuell bedienten Simulationswerkzeug zu einem virtuellen Labor für KI-Agenten weiterentwickeln.
 
-Forschende legen wissenschaftliche Ziele fest, anstatt jeden Simulationsschritt vorzugeben. Ein Team von KI-Agenten formuliert gemeinsam Hypothesen, entwirft numerische Experimente, bewertet die Aussagekraft der Ergebnisse und entscheidet, was als Nächstes untersucht wird.
+Die Forschung mit VeriCAE ist **zielorientiert** und **agentengeleitet**. Forschende legen die wissenschaftlichen Ziele fest, ohne jeden Simulationsschritt vorzugeben. Ein Team von KI-Agenten formuliert gemeinsam Hypothesen, entwirft numerische Experimente, bewertet die Belege und entscheidet, was als Nächstes untersucht wird.
 
-Die technische Grundlage von VeriCAE ist **Verified-Model-First**. Ausgangspunkt jeder Untersuchung ist ein Referenzmodell, dessen Eignung für die jeweilige Forschungsfrage geprüft wurde. Wissenschaftliche Befunde stützen sich auf nachvollziehbare Nachweise und unterliegen einer unabhängigen Prüfung.
+Die technische Grundlage von VeriCAE ist **Verified-Model-First**. Ausgangspunkt jeder Untersuchung ist ein Referenzmodell, dessen Eignung für die jeweilige Forschungsfrage geprüft wurde. Damit wissenschaftliche Befunde **überprüfbar** sind, stützen sich die Schlussfolgerungen auf nachvollziehbare Belege und werden unabhängig geprüft.
 
 ### Welche Fragen lassen sich untersuchen?
 
