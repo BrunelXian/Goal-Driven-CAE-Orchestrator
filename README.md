@@ -52,28 +52,40 @@ At the engineering foundation of VeriCAE is **Verified-Model-First**: scientific
 
 ## 2. How does VeriCAE work?
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/vericae/images/research-workflow-dark.svg">
-  <img src="docs/vericae/images/research-workflow-light.svg" alt="VeriCAE research workflow: define a research goal; Main coordinates CAE, Results and Independent Validation; scoped MCP connects the research layer to AbqJobPilot; returned evidence informs research findings and the next decision." width="100%">
-</picture>
+VeriCAE organises a persistent team of AI agents around a human-defined research objective. The team explores hypotheses, designs numerical experiments, examines physical evidence and adapts its research strategy through successive iterations.
 
-### The three research skills
+<a href="./docs/vericae/images/02-architecture/02-architecture-en-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/02-architecture/02-architecture-en-light.svg" alt="A researcher defines the objective. Main coordinates three specialist agents, synthesises findings and continues or refines the investigation, with milestone review by the researcher and numerical experiments through AbqJobPilot and Abaqus."></a>
+<a href="./docs/vericae/images/02-architecture/02-architecture-en-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/02-architecture/02-architecture-en-dark.svg" alt="A researcher defines the objective. Main coordinates three specialist agents, synthesises findings and continues or refines the investigation, with milestone review by the researcher and numerical experiments through AbqJobPilot and Abaqus."></a>
+<!-- AGENT-READABLE DIAGRAM SUMMARY: Inside the virtual laboratory
+- Researcher → Main Agent: human-defined objective; question, scope and constraints.
+- Research team: persistent multi-agent collaboration. Main exchanges bounded tasks and returned findings with each specialist. CAE Agent produces simulation-ready models, Results Agent produces scientific observations, and Independent Validation Agent provides an independent assessment.
+- Autonomous research: Main Agent → Research findings (Synthesise). Research findings → Main Agent (Continue / Refine) within the agreed Research Contract. Findings include evidence and the next decision.
+- Human oversight: Research findings → Researcher (Milestone review), shown by a purple dashed arrow.
+- Computational execution: CAE Agent → AbqJobPilot (Model inputs); AbqJobPilot ↔ Abaqus (numerical experiments); AbqJobPilot → Results Agent (Execution evidence).
+- Scope / Boundary note: Model inputs and Execution evidence show the conceptual flow of research artefacts. AbqJobPilot manages authorisation, jobs and execution evidence. Abaqus performs the numerical calculations.
+-->
 
-1. **Initiate CAE Research** — Frame the question, agree on the scope and acceptance criteria, and create a Research Contract and Research Card.
-2. **Conduct CAE Research** — Main coordinates scoped Task Cards across three specialist conversations: CAE reviews the model and physics, Results analyzes observations and provenance, and Independent Validation checks claims independently. Main synthesizes the findings and proposes the next research decision.
-3. **Set Up Research Environment** — When computational tools are needed, verify the actual environment, MCP availability and service identity before dependent work proceeds.
+### Three Research Skills
 
-### Two products, two responsibilities
+- **Initiate CAE Research** — Define the research question, objectives, constraints and acceptance criteria.
+- **Conduct CAE Research** — Coordinate specialist agents, investigate hypotheses, evaluate evidence and refine research strategies.
+- **Set Up Research Environment** — Inspect and verify the computational environment required for the investigation.
 
-VeriCAE is built on **Codex Native** conversations. Main is the sole writer of primary research state; contracts, cards, tasks and reports are inspectable Markdown/YAML files. No separate VeriCAE agent runtime or database is required. Role and Task Card boundaries define the research workflow, not a host-enforced security sandbox.
+### Research Intelligence & Execution Infrastructure
 
-**[AbqJobPilot](https://github.com/BrunelXian/AbqJobPilot)** is the independent Windows execution platform. It owns authorization, job lifecycles and execution evidence, connecting to VeriCAE through MCP. A research agreement does not authorize a solver run.
+VeriCAE separates scientific reasoning from computational execution.
 
-*The architecture diagram illustrates the intended research workflow, not a completed end-to-end live solver run.*
+- **VeriCAE** — Coordinates the research team, manages scientific objectives, evaluates evidence and guides research decisions.
+- [**AbqJobPilot**](https://github.com/BrunelXian/AbqJobPilot) — Manages authorised solver execution, simulation jobs and traceable execution evidence.
 
-The historical axial-bar verification demonstrates numerical agreement and independent review; a newly initiated real Abaqus solve-and-extract loop remains unqualified end to end. [Technical architecture](ENGINE.md) · [Engineering case study](docs/vericae/ENGINEERING-CASE-STUDY.md) · [Verification status](docs/COMPATIBILITY.md)
+The two systems communicate through MCP. The current implementation uses native Codex conversations for multi-agent collaboration.
 
-### Repository Structure
+*The diagram illustrates the conceptual research and data flow. See the current verification status for implementation boundaries.*
+
+[Technical Architecture](ENGINE.md) · [Engineering Case Study](docs/vericae/ENGINEERING-CASE-STUDY.md) · [Verification Status](docs/COMPATIBILITY.md)
+
+<details>
+<summary><strong>Repository Structure</strong></summary>
 
 ```text
 product/vericae/
@@ -86,6 +98,8 @@ product/vericae/
 ├── developer/                            Workspace checker for developers
 └── release/                              Package builder and release tests
 ```
+
+</details>
 
 ## 3. Installation
 
