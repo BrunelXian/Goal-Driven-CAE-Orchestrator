@@ -9,6 +9,14 @@ Integration maturity: Available, In development, Planned.
 existing (solid): OpenAI Codex to VeriCAE, VeriCAE to AbqJobPilot, AbqJobPilot to Abaqus.
 roadmap (dashed): DeepSeek Harness to VeriCAE, Claude Code to VeriCAE, Grok Build to VeriCAE, Google Antigravity to VeriCAE, VeriCAE to AnsJobPilot, VeriCAE to COMSOL MCP Agent, AnsJobPilot to Ansys, COMSOL MCP Agent to COMSOL Multiphysics.
 The diagram ends at 04 CAE solvers. No separate boundary statement is shown.</desc>
+<defs>
+<marker id="tip-existing" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="14" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M2 6 L12 6 M5 2 L12 6 L5 10" fill="none" stroke="#292D2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</marker>
+<marker id="tip-roadmap" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="14" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M2 6 L12 6 M5 2 L12 6 L5 10" fill="none" stroke="#545C57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+</marker>
+</defs>
 <rect width="1500" height="955" fill="#FFFEFA"/>
 <path d="M62 109 Q157 107 252 108.5 T385 108" fill="none" stroke="#DFEBF3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <text x="60" y="87" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="51" font-weight="700" fill="#292D2B">The road ahead</text>
@@ -27,28 +35,17 @@ The diagram ends at 04 CAE solvers. No separate boundary statement is shown.</de
 <text x="62" y="169" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="21" font-weight="700" fill="#545C57">01</text>
 <text x="106" y="169" text-anchor="start" font-family="Comic Neue, Comic Sans MS, cursive, sans-serif" font-size="23" font-weight="700" fill="#292D2B">Agent hosts &amp; harnesses</text>
 <path d="M104 177.5 c24 1.6 58 3.1 98 -0.7" fill="none" stroke="#B3C5CC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M218.0 308.0 C218.0 343.0 550.0 319 550.0 357" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M544.69 348.53 L550.0 357 L555.31 348.53" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M523.0 299.2 C523.0 334.2 650.0 319 650.0 357" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
-<path d="M644.69 348.53 L650.0 357 L655.31 348.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M788.0 295.2 C788.0 330.2 750.0 319 750.0 357" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
-<path d="M744.69 348.53 L750.0 357 L755.31 348.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M1044.0 298.8 C1044.0 333.8 850.0 319 850.0 357" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
-<path d="M844.69 348.53 L850.0 357 L855.31 348.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M1311.0 296.0 C1311.0 331.0 950.0 319 950.0 357" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
-<path d="M944.69 348.53 L950.0 357 L955.31 348.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M578.48 560 C578.48 609 340.0 599 340.0 648" fill="none" stroke="#292D2B" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M334.69 639.53 L340.0 648 L345.31 639.53" fill="none" stroke="#292D2B" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M750.0 560 C750.0 609 750.0 599 750.0 648" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
-<path d="M744.69 639.53 L750.0 648 L755.31 639.53" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M921.52 560 C921.52 609 1160.0 599 1160.0 648" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
-<path d="M1154.69 639.53 L1160.0 648 L1165.31 639.53" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M340.0 764 C340.0 800 340.0 806 340.0 837" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M334.69 828.53 L340.0 837 L345.31 828.53" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M750.0 764 C750.0 800 750.0 806 750.0 837" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
-<path d="M744.69 828.53 L750.0 837 L755.31 828.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<path d="M1160.0 764 C1160.0 800 1160.0 806 1160.0 837" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9"/>
-<path d="M1154.69 828.53 L1160.0 837 L1165.31 828.53" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M218.0 308.0 C251.20 330.08 521.48 335.60 550.0 354" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" marker-end="url(#tip-existing)"/>
+<path d="M523.0 299.2 C535.70 325.50 627.14 332.08 650.0 354" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9" marker-end="url(#tip-roadmap)"/>
+<path d="M788.0 295.2 C784.20 323.42 756.84 330.48 750.0 354" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9" marker-end="url(#tip-roadmap)"/>
+<path d="M1044.0 298.8 C1024.60 325.30 884.22 331.92 850.0 354" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9" marker-end="url(#tip-roadmap)"/>
+<path d="M1311.0 296.0 C1274.90 323.84 985.96 330.80 950.0 354" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9" marker-end="url(#tip-roadmap)"/>
+<path d="M578.48 560 C554.63 600.80 382.93 611.00 340.0 645" fill="none" stroke="#292D2B" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1" marker-end="url(#tip-existing)"/>
+<path d="M750.0 560 C750.00 600.80 750.00 611.00 750.0 645" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9" marker-end="url(#tip-roadmap)"/>
+<path d="M921.52 560 C945.37 600.80 1117.07 611.00 1160.0 645" fill="none" stroke="#545C57" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9" marker-end="url(#tip-roadmap)"/>
+<path d="M340.0 764 C340.00 797.60 340.00 806.00 340.0 834" fill="none" stroke="#292D2B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" marker-end="url(#tip-existing)"/>
+<path d="M750.0 764 C750.00 797.60 750.00 806.00 750.0 834" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9" marker-end="url(#tip-roadmap)"/>
+<path d="M1160.0 764 C1160.00 797.60 1160.00 806.00 1160.0 834" fill="none" stroke="#545C57" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 9" marker-end="url(#tip-roadmap)"/>
 <g id="openai_codex">
 <path d="M79 185.23 C155.6 186.11 280.4 187.55 357.0 187.06 Q374.66 186.89 374.79 204.0 C375.13 230.2 373.30 268.6 372.18 290.0 Q373.02 306.41 357.0 308.88 C277.3 308.74 158.7 307.73 79 305.77 Q63.60 305.59 60.62 290.0 C63.08 262.6 61.41 227.8 61.59 204.0 Q61.11 185.10 79 185.57 Z" fill="#E1EEDB" stroke="#292D2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <g id="icon-terminal-75-212" transform="translate(75 212.35) scale(1.05)">
