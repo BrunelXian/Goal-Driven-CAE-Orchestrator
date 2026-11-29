@@ -67,6 +67,7 @@ VeriCAE organises a persistent team of AI agents around a human-defined research
 - Human oversight: Research findings → Researcher (Milestone review), shown by a purple dashed arrow.
 - Computational execution: CAE Agent → AbqJobPilot (Model inputs); AbqJobPilot ↔ Abaqus (numerical experiments); AbqJobPilot → Results Agent (Execution evidence).
 - Scope / Boundary note: Model inputs and Execution evidence show the conceptual flow of research artefacts. AbqJobPilot manages authorisation, jobs and execution evidence. Abaqus performs the numerical calculations.
+- In v1.0.0, MCP submission and evidence access are mediated by Main.
 -->
 
 ### Three Research Skills
@@ -83,8 +84,6 @@ VeriCAE separates scientific reasoning from computational execution.
 - [**AbqJobPilot**](https://github.com/BrunelXian/AbqJobPilot) — Manages authorised solver execution, simulation jobs and traceable execution evidence.
 
 The two systems communicate through MCP. The current implementation uses native Codex conversations for multi-agent collaboration.
-
-*The diagram illustrates the conceptual research and data flow. See the current verification status for implementation boundaries.*
 
 [Technical Architecture](ENGINE.md) · [Engineering Case Study](docs/vericae/ENGINEERING-CASE-STUDY.md) · [Verification Status](docs/COMPATIBILITY.md)
 
@@ -117,18 +116,18 @@ Download VeriCAE from the [latest release](https://github.com/BrunelXian/Goal-Dr
 
 Open Codex and paste the following prompt:
 
-```yaml
+```text
 Install VeriCAE from the downloaded release package.
 
-Follow the official installation guide:
-https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/blob/main/docs/INSTALL.md
+GitHub repository:
+https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator
 
-Verify that the plugin is installed and all three research skills are available.
+Follow the official installation instructions and verify that all three research skills are available.
 ```
 
 ### Connect to Abaqus
 
-Download [AbqJobPilot](https://github.com/BrunelXian/AbqJobPilot/releases/latest) and configure your existing Abaqus installation.
+Download [AbqJobPilot for Windows x64](https://github.com/BrunelXian/AbqJobPilot/releases/latest) and configure your existing Abaqus installation.
 
 Use **Set Up Research Environment** to verify the computational environment.
 
@@ -167,11 +166,11 @@ The development of VeriCAE is informed by ongoing research in computational mech
 
 *These projects inform the ongoing development and intended research applications of VeriCAE.*
 
-[Q&A](docs/vericae/RESEARCH-AGENDA.md) · [Integration & Compatibility](docs/COMPATIBILITY.md)
+[Research Agenda](docs/vericae/RESEARCH-AGENDA.md) · [Q&A](docs/vericae/QA.md) · [Integration & Compatibility](docs/COMPATIBILITY.md)
 
 <br>
 
-## 5. Team & Contributors
+## 5. Developers & Contributors
 
 <p align="center">
   <a href="https://github.com/BrunelXian"><img src="docs/vericae/images/team-profiles.svg#founder" width="48%" alt="@BrunelXian — Founder, System Architect &amp; Maintainer, Brunel University of London"></a>

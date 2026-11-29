@@ -10,4 +10,5 @@ Project overview · [English](../README.md) · [简体中文](../README_CN.md)
 | Follow a task from Main to a specialist and back | [Agent Collaboration Protocol](../product/vericae/vericae-research/references/cross-thread-protocol.md) describes assignment, role replies and review. |
 | Check the execution-platform connection from a project chat | [MCP Integration](../product/vericae/vericae-research/references/mcp-runtime-verification.md) covers tool discovery, a read-only call and service identity checks. |
 | Trace a displacement result back to its evidence | [Engineering Evidence](vericae/ENGINEERING-CASE-STUDY.md) follows the historical axial-bar case. [Replay the calculation](vericae/demo/README.md) or [check the release verdicts](COMPATIBILITY.md). |
-| Explore the next research questions | [Q&A](vericae/RESEARCH-AGENDA.md) outlines proposed experiments on independent review, experiment selection and transfer across solvers. |
+| Explore the next research questions | [Research Agenda](vericae/RESEARCH-AGENDA.md) outlines proposed experiments on independent review, experiment selection and transfer across solvers. |
+| Ask a question or share your experience | [Q&A](vericae/QA.md) points readers to the issue tracker for questions about VeriCAE and its research applications. |
