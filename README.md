@@ -29,6 +29,8 @@
 
 </div>
 
+<br>
+
 ## 1. What is VeriCAE?
 
 VeriCAE is an open-source agentic research framework designed to transform CAE from a human-operated simulation tool into a virtual laboratory for AI agents.
@@ -49,6 +51,8 @@ At the engineering foundation of VeriCAE is **Verified-Model-First**: scientific
 -->
 
 *Illustrative research directions. [See current verification scope](docs/COMPATIBILITY.md#what-has-been-verified).*
+
+<br>
 
 ## 2. How does VeriCAE work?
 
@@ -101,6 +105,8 @@ product/vericae/
 
 </details>
 
+<br>
+
 ## 3. Installation
 
 VeriCAE currently runs on Codex Desktop and requires an existing Abaqus installation for numerical experiments.
@@ -132,6 +138,8 @@ Simply tell Codex what you want to investigate. For example, *"Use VeriCAE to in
 
 [Installation Guide](docs/INSTALL.md) · [Compatibility & Requirements](docs/COMPATIBILITY.md)
 
+<br>
+
 ## 4. Development Roadmap
 
 VeriCAE aims to make goal-driven CAE research less dependent on any single agent host or simulation platform, while continuously improving research autonomy, reproducibility and independent verification.
@@ -160,6 +168,8 @@ The development of VeriCAE is informed by ongoing research in computational mech
 *These projects inform the ongoing development and intended research applications of VeriCAE.*
 
 [Q&A](docs/vericae/RESEARCH-AGENDA.md) · [Integration & Compatibility](docs/COMPATIBILITY.md)
+
+<br>
 
 ## 5. Team & Contributors
 
