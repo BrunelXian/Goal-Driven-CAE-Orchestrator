@@ -64,13 +64,10 @@ class Drawing:
         )
         node(self.root, "title", id="title").text = copy["title"]
         node(self.root, "desc", id="desc").text = "\n".join(
-            [copy["subtitle"]]
-            + [
-                " ".join(
-                    (v["name"], v["question"], v["body"], copy["exampleLabel"], v["example"], v["alt"])
-                )
-                for v in (copy["cards"][c["id"]] for c in self.cards)
-            ]
+            " ".join(
+                (v["name"], v["question"], v["body"], copy["exampleLabel"], v["example"], v["alt"])
+            )
+            for v in (copy["cards"][c["id"]] for c in self.cards)
         )
         self.definitions()
 
@@ -187,20 +184,31 @@ class Drawing:
             max_size, round(max_size * width / max(1, self.measure(value, max_size, family, weight)), 2)
         )
 
-    def frame(self, g, height, color):
-        # Cubic edges and quadratic corners, with the seeded wobble used by Figure 03.
+    def frame(self, g, height, card):
         w, h, r = self.column, height, self.lay["radius"]
+        bend = self.lay["edgeBend"]
+        top_bend = card.get("topEdgeBend", bend)
+        corner_offsets = card.get("cornerOffsets", {})
 
-        def j():
-            return round(self.rng.uniform(-1.6, 1.6), 2)
+        # Offset the cubic control points perpendicular to each edge.
+        def offset(limit=bend):
+            return round(self.rng.uniform(-limit, limit), 2)
+
+        # A short horizontal return joins the offset corner to the vertical edge.
+        right_join = f"{w} {r}"
+        if "topRight" in corner_offsets:
+            right_join = f"{w + corner_offsets['topRight']} {r} H{w}"
+        left_join = f"0 {h - r}"
+        if "bottomLeft" in corner_offsets:
+            left_join = f"{corner_offsets['bottomLeft']} {h - r} H0"
 
         d = (
-            f"M{r} {j()} C{w * 0.32} {j()} {w * 0.68} {j()} {w - r} {j()} Q{w + j()} {j()} {w + j()} {r} "
-            f"C{w + j()} {h * 0.35} {w + j()} {h * 0.68} {w + j()} {h - r} Q{w + j()} {h + j()} {w - r} {h + j()} "
-            f"C{w * 0.68} {h + j()} {w * 0.31} {h + j()} {r} {h + j()} Q{j()} {h + j()} {j()} {h - r} "
-            f"C{j()} {h * 0.66} {j()} {h * 0.33} {j()} {r} Q{j()} {j()} {r} 0Z"
+            f"M{r} 0 C{w * 0.32} {offset(top_bend)} {w * 0.68} {offset(top_bend)} {w - r} 0 Q{w} 0 {right_join} "
+            f"C{w + offset()} {h * 0.35} {w + offset()} {h * 0.68} {w} {h - r} Q{w} {h} {w - r} {h} "
+            f"C{w * 0.68} {h + offset()} {w * 0.31} {h + offset()} {r} {h} Q0 {h} {left_join} "
+            f"C{offset()} {h * 0.66} {offset()} {h * 0.33} 0 {r} Q0 0 {r} 0Z"
         )
-        self.path(g, d, fill=tint(self.colors["paper"], self.colors[color], 0.29), weight=2.4)
+        self.path(g, d, fill=tint(self.colors["paper"], self.colors[card["color"]], 0.29), weight=2.4)
 
     def card(self, index, card, lines, height, body_y, rule_y):
         layout, sizes = self.lay, self.sizes
@@ -210,7 +218,7 @@ class Drawing:
         g = self.group(self.root, f"translate({x:g} {y:g})")
         g.set("id", card["id"])
         data, color, p = self.copy["cards"][card["id"]], card["color"], layout["padding"]
-        self.frame(g, height, color)
+        self.frame(g, height, card)
         self.text(
             g,
             p,
@@ -274,18 +282,6 @@ class Drawing:
             viewBox=f"0 0 {layout['width']} {canvas_h}",
         )
         node(self.root, "rect", width="100%", height="100%", fill=self.colors["paper"])
-        x = layout["margin"]
-        title = self.copy["title"]
-        size = self.fit(title, sizes["title"], layout["width"] - 2 * x)
-        width = self.measure(title, size, "display", 700)
-        self.path(
-            self.root,
-            f"M{x + 1} 74 Q{x + width * 0.52:.1f} 77 {x + width:.1f} 73",
-            stroke="blue",
-            weight=8,
-        )
-        self.text(self.root, x, 62, title, size, weight=700)
-        self.text(self.root, x, 106, self.copy["subtitle"], sizes["subtitle"], color="muted")
         for i, (card, body_lines) in enumerate(zip(self.cards, lines)):
             self.card(i, card, body_lines, height, body_y, rule_y)
         return ET.tostring(self.root, encoding="unicode") + "\n"

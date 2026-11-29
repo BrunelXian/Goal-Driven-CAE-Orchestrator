@@ -39,10 +39,9 @@ At the engineering foundation of VeriCAE is **Verified-Model-First**: scientific
 
 ### What can you investigate?
 
-<a href="./docs/vericae/images/01-applications/01-applications-en-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-en-light.svg" alt="Beyond numerical simulation: four research directions in one virtual laboratory — scientific discovery, inverse identification, design and process optimisation, and sequential decision-making."></a>
-<a href="./docs/vericae/images/01-applications/01-applications-en-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-en-dark.svg" alt="Beyond numerical simulation: four research directions in one virtual laboratory — scientific discovery, inverse identification, design and process optimisation, and sequential decision-making."></a>
-<!-- AGENT-READABLE DIAGRAM SUMMARY: Beyond numerical simulation
-- Subtitle: One virtual laboratory, different scientific questions.
+<a href="./docs/vericae/images/01-applications/01-applications-en-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-en-light.svg" alt="Four VeriCAE research directions: scientific discovery, inverse identification, design and process optimisation, and sequential decision-making."></a>
+<a href="./docs/vericae/images/01-applications/01-applications-en-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-en-dark.svg" alt="Four VeriCAE research directions: scientific discovery, inverse identification, design and process optimisation, and sequential decision-making."></a>
+<!-- AGENT-READABLE DIAGRAM SUMMARY: VeriCAE research directions
 - Card 01: Scientific Discovery. Why? Example: Agent-led discovery of physical laws and counterexamples. A question mark highlights the force–displacement curve that peaks and turns downward.
 - Card 02: Inverse Identification. What is it? Example: Small-punch constitutive calibration. Test observations and a model curve share the force–travel axes.
 - Card 03: Design & Process Optimisation. Which is better? Example: Structural & manufacturing optimisation. Truss layouts A, B and C share a span and loading, with B marked for comparison.
