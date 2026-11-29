@@ -128,11 +128,7 @@ Use **Set Up Research Environment** to verify the computational environment.
 
 ### Start your first study
 
-Simply tell Codex what you want to investigate:
-
-```css
-Use VeriCAE to investigate how notch geometry affects the stiffness of a cantilever beam.
-```
+Simply tell Codex what you want to investigate. For example, *"Use VeriCAE to investigate how notch geometry affects the stiffness of a cantilever beam."*
 
 [Installation Guide](docs/INSTALL.md) · [Compatibility & Requirements](docs/COMPATIBILITY.md)
 
