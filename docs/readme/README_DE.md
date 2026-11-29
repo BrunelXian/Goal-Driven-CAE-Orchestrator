@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/vericae/images/vericae-logo.svg" alt="VeriCAE – Finite-Elemente-Netz mit Prüfzeichen" width="96" height="96">
+<img src="../vericae/images/vericae-logo.svg" alt="VeriCAE – Finite-Elemente-Netz mit Prüfzeichen" width="96" height="96">
 
 # VeriCAE
 
@@ -9,23 +9,23 @@
 *CAE als virtuelles Labor für KI-gestützte wissenschaftliche Entdeckungen.*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/vericae/images/hero-principles/hero-principles-en-dark.svg#github">
-  <img src="docs/vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="Zielorientiert: Der Mensch legt die Ziele fest. Agentengeleitet: Mehrere Agenten untersuchen die Fragestellung. Überprüfbar: Die Ergebnisse werden unabhängig geprüft.">
+  <source media="(prefers-color-scheme: dark)" srcset="../vericae/images/hero-principles/hero-principles-en-dark.svg#github">
+  <img src="../vericae/images/hero-principles/hero-principles-en-light.svg#github" width="744" alt="Zielorientiert: Der Mensch legt die Ziele fest. Agentengeleitet: Mehrere Agenten untersuchen die Fragestellung. Überprüfbar: Die Ergebnisse werden unabhängig geprüft.">
 </picture>
 
-[English](README.md) · [简体中文](README_CN.md) · [日本語](README_JA.md) · **Deutsch** · [Français](README_FR.md)
+[English](../../README.md) · [简体中文](README_CN.md) · [日本語](README_JA.md) · **Deutsch** · [Français](README_FR.md)
 
-[![Projekt – Forschungssoftware](https://img.shields.io/badge/Project-Research%20Software-386597)](product/vericae/vericae-research/README.md)
-[![Arbeitsweise – zielorientiert](https://img.shields.io/badge/Workflow-Goal--Driven-237468)](ENGINE.md#research-decisions)
-[![Laufzeitumgebung – Codex Native](https://img.shields.io/badge/Runtime-Codex%20Native-70599C)](ENGINE.md#connection-and-recovery)
-[![Schnittstelle – MCP](https://img.shields.io/badge/Interface-MCP-286E86)](product/vericae/vericae-research/references/mcp-runtime-verification.md)
+[![Projekt – Forschungssoftware](https://img.shields.io/badge/Project-Research%20Software-386597)](../../product/vericae/vericae-research/README.md)
+[![Arbeitsweise – zielorientiert](https://img.shields.io/badge/Workflow-Goal--Driven-237468)](../ENGINE.md#research-decisions)
+[![Laufzeitumgebung – Codex Native](https://img.shields.io/badge/Runtime-Codex%20Native-70599C)](../ENGINE.md#connection-and-recovery)
+[![Schnittstelle – MCP](https://img.shields.io/badge/Interface-MCP-286E86)](../../product/vericae/vericae-research/references/mcp-runtime-verification.md)
 <br>
-[![Version – v1.0.0](https://img.shields.io/badge/Release-v1.0.0-365E94)](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/tag/v1.0.0)
-[![Lizenz – Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-96536E)](LICENSE)
+[![Version – v1.0.0](https://img.shields.io/badge/Release-v1.0.0-365E94)](https://github.com/BrunelXian/VeriCAE/releases/tag/v1.0.0)
+[![Lizenz – Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-96536E)](../../LICENSE)
 [![Ausführungsplattform – AbqJobPilot](https://img.shields.io/badge/Execution-AbqJobPilot-97562F)](https://github.com/BrunelXian/AbqJobPilot)
-[![Solver – Abaqus](https://img.shields.io/badge/Solver-Abaqus-75612A)](docs/vericae/INT-001.md "Frühere Verifikation eines axial belasteten Stabs mit Abaqus")
+[![Solver – Abaqus](https://img.shields.io/badge/Solver-Abaqus-75612A)](../vericae/INT-001.md "Frühere Verifikation eines axial belasteten Stabs mit Abaqus")
 
-[Release herunterladen](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/tag/v1.0.0) · [Dokumentationsübersicht](docs/README.md) · [Quellcode ansehen](product/vericae/)
+[Release herunterladen](https://github.com/BrunelXian/VeriCAE/releases/latest) · [Dokumentationsübersicht](../README.md) · [Quellcode ansehen](../../product/vericae/)
 
 </div>
 
@@ -41,8 +41,8 @@ Die technische Grundlage von VeriCAE ist **Verified-Model-First**. Ausgangspunkt
 
 ### Welche Fragen lassen sich untersuchen?
 
-<a href="./docs/vericae/images/01-applications/01-applications-de-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-de-light.svg" alt="Vier Forschungsfelder von VeriCAE: wissenschaftliche Entdeckung, inverse Identifikation, Entwurfs- und Prozessoptimierung sowie sequenzielle Entscheidungen."></a>
-<a href="./docs/vericae/images/01-applications/01-applications-de-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/01-applications/01-applications-de-dark.svg" alt="Vier Forschungsfelder von VeriCAE: wissenschaftliche Entdeckung, inverse Identifikation, Entwurfs- und Prozessoptimierung sowie sequenzielle Entscheidungen."></a>
+<a href="../vericae/images/01-applications/01-applications-de-light.svg#gh-light-mode-only"><img src="../vericae/images/01-applications/01-applications-de-light.svg" alt="Vier Forschungsfelder von VeriCAE: wissenschaftliche Entdeckung, inverse Identifikation, Entwurfs- und Prozessoptimierung sowie sequenzielle Entscheidungen."></a>
+<a href="../vericae/images/01-applications/01-applications-de-dark.svg#gh-dark-mode-only"><img src="../vericae/images/01-applications/01-applications-de-dark.svg" alt="Vier Forschungsfelder von VeriCAE: wissenschaftliche Entdeckung, inverse Identifikation, Entwurfs- und Prozessoptimierung sowie sequenzielle Entscheidungen."></a>
 <!-- AGENT-READABLE DIAGRAM SUMMARY: VeriCAE research directions
 - Card 01: Scientific Discovery. Why? Example: Agent-led discovery of physical laws and counterexamples. A question mark highlights the force–displacement curve that peaks and turns downward.
 - Card 02: Inverse Identification. What is it? Example: Small-punch constitutive calibration. Test observations and a model curve share the force–travel axes.
@@ -50,7 +50,7 @@ Die technische Grundlage von VeriCAE ist **Verified-Model-First**. Ausgangspunkt
 - Card 04: Sequential Decision-Making. What to do next? Example: Laser deposition scan-path learning. The agent sends an action to the CAE environment and receives physical feedback.
 -->
 
-*Beispiele für Forschungsrichtungen. [Zum aktuellen Stand der Verifikation](docs/COMPATIBILITY.md#what-has-been-verified).*
+*Beispiele für Forschungsrichtungen. [Zum aktuellen Stand der Verifikation](../COMPATIBILITY.md#what-has-been-verified).*
 
 <br>
 
@@ -58,8 +58,8 @@ Die technische Grundlage von VeriCAE ist **Verified-Model-First**. Ausgangspunkt
 
 In VeriCAE arbeitet ein festes Team von KI-Agenten an einem vom Menschen definierten Forschungsziel. Das Team untersucht Hypothesen, plant numerische Experimente, prüft die physikalischen Befunde und passt seine Forschungsstrategie von Iteration zu Iteration an.
 
-<a href="./docs/vericae/images/02-architecture/02-architecture-de-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/02-architecture/02-architecture-de-light.svg" alt="Forschende legen das Ziel fest und prüfen die Ergebnisse an Meilensteinen. Der Main Agent koordiniert drei spezialisierte Agenten, führt die Befunde zusammen und setzt die Untersuchung fort oder passt sie an. Numerische Experimente laufen über AbqJobPilot und Abaqus."></a>
-<a href="./docs/vericae/images/02-architecture/02-architecture-de-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/02-architecture/02-architecture-de-dark.svg" alt="Forschende legen das Ziel fest und prüfen die Ergebnisse an Meilensteinen. Der Main Agent koordiniert drei spezialisierte Agenten, führt die Befunde zusammen und setzt die Untersuchung fort oder passt sie an. Numerische Experimente laufen über AbqJobPilot und Abaqus."></a>
+<a href="../vericae/images/02-architecture/02-architecture-de-light.svg#gh-light-mode-only"><img src="../vericae/images/02-architecture/02-architecture-de-light.svg" alt="Forschende legen das Ziel fest und prüfen die Ergebnisse an Meilensteinen. Der Main Agent koordiniert drei spezialisierte Agenten, führt die Befunde zusammen und setzt die Untersuchung fort oder passt sie an. Numerische Experimente laufen über AbqJobPilot und Abaqus."></a>
+<a href="../vericae/images/02-architecture/02-architecture-de-dark.svg#gh-dark-mode-only"><img src="../vericae/images/02-architecture/02-architecture-de-dark.svg" alt="Forschende legen das Ziel fest und prüfen die Ergebnisse an Meilensteinen. Der Main Agent koordiniert drei spezialisierte Agenten, führt die Befunde zusammen und setzt die Untersuchung fort oder passt sie an. Numerische Experimente laufen über AbqJobPilot und Abaqus."></a>
 <!-- AGENT-READABLE DIAGRAM SUMMARY: Inside the virtual laboratory
 - Researcher → Main Agent: human-defined objective; question, scope and constraints.
 - Research team: persistent multi-agent collaboration. Main exchanges bounded tasks and returned findings with each specialist. CAE Agent produces simulation-ready models, Results Agent produces scientific observations, and Independent Validation Agent provides an independent assessment.
@@ -85,7 +85,7 @@ VeriCAE trennt wissenschaftliche Schlussfolgerungen von der Ausführung der Bere
 
 Beide Systeme kommunizieren über MCP. Für die Zusammenarbeit der Agenten nutzt die aktuelle Implementierung native Codex-Unterhaltungen.
 
-[Technische Architektur](ENGINE.md) · [Ingenieurwissenschaftliche Fallstudie](docs/vericae/ENGINEERING-CASE-STUDY.md) · [Stand der Verifikation](docs/COMPATIBILITY.md)
+[Technische Architektur](../ENGINE.md) · [Ingenieurwissenschaftliche Fallstudie](../vericae/ENGINEERING-CASE-STUDY.md) · [Stand der Verifikation](../COMPATIBILITY.md)
 
 <details>
 <summary><strong>Aufbau des Repositorys</strong></summary>
@@ -112,7 +112,7 @@ VeriCAE läuft derzeit auf Codex Desktop. Für numerische Experimente ist eine v
 
 ### VeriCAE installieren
 
-Laden Sie VeriCAE von der [aktuellen Release-Seite](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/latest) herunter.
+Laden Sie VeriCAE von der [aktuellen Release-Seite](https://github.com/BrunelXian/VeriCAE/releases/latest) herunter.
 
 Öffnen Sie Codex und fügen Sie die folgende Anweisung ein:
 
@@ -120,7 +120,7 @@ Laden Sie VeriCAE von der [aktuellen Release-Seite](https://github.com/BrunelXia
 Installiere VeriCAE aus dem heruntergeladenen Release-Paket.
 
 GitHub-Repository:
-https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator
+https://github.com/BrunelXian/VeriCAE
 
 Befolge die offizielle Installationsanleitung und prüfe, ob alle drei Forschungs-Skills verfügbar sind.
 ```
@@ -135,7 +135,7 @@ Prüfen Sie die Rechenumgebung mit **Set Up Research Environment**.
 
 Beschreiben Sie in Codex, was Sie untersuchen möchten. Zum Beispiel: *„Untersuche mit VeriCAE, wie sich die Kerbgeometrie auf die Steifigkeit eines Kragträgers auswirkt.“*
 
-[Installationsanleitung](docs/INSTALL.md) · [Kompatibilität und Voraussetzungen](docs/COMPATIBILITY.md)
+[Installationsanleitung](../INSTALL.md) · [Kompatibilität und Voraussetzungen](../COMPATIBILITY.md)
 
 <br>
 
@@ -143,8 +143,8 @@ Beschreiben Sie in Codex, was Sie untersuchen möchten. Zum Beispiel: *„Unters
 
 VeriCAE soll die zielorientierte CAE-Forschung unabhängiger von einzelnen Agentenhosts und Simulationsplattformen machen. Zugleich sollen die Autonomie und Reproduzierbarkeit der Forschung sowie die unabhängige Verifikation kontinuierlich verbessert werden.
 
-<a href="./docs/vericae/images/03-roadmap/03-roadmap-de-light.svg#gh-light-mode-only"><img src="./docs/vericae/images/03-roadmap/03-roadmap-de-light.svg" alt="VeriCAE verbindet Agentenhosts mit CAE-Solvern. Der bestehende Pfad führt von OpenAI Codex über VeriCAE und AbqJobPilot zu Abaqus. Die Anbindung von ANSYS und COMSOL Multiphysics ist geplant."></a>
-<a href="./docs/vericae/images/03-roadmap/03-roadmap-de-dark.svg#gh-dark-mode-only"><img src="./docs/vericae/images/03-roadmap/03-roadmap-de-dark.svg" alt="VeriCAE verbindet Agentenhosts mit CAE-Solvern. Der bestehende Pfad führt von OpenAI Codex über VeriCAE und AbqJobPilot zu Abaqus. Die Anbindung von ANSYS und COMSOL Multiphysics ist geplant."></a>
+<a href="../vericae/images/03-roadmap/03-roadmap-de-light.svg#gh-light-mode-only"><img src="../vericae/images/03-roadmap/03-roadmap-de-light.svg" alt="VeriCAE verbindet Agentenhosts mit CAE-Solvern. Der bestehende Pfad führt von OpenAI Codex über VeriCAE und AbqJobPilot zu Abaqus. Die Anbindung von ANSYS und COMSOL Multiphysics ist geplant."></a>
+<a href="../vericae/images/03-roadmap/03-roadmap-de-dark.svg#gh-dark-mode-only"><img src="../vericae/images/03-roadmap/03-roadmap-de-dark.svg" alt="VeriCAE verbindet Agentenhosts mit CAE-Solvern. Der bestehende Pfad führt von OpenAI Codex über VeriCAE und AbqJobPilot zu Abaqus. Die Anbindung von ANSYS und COMSOL Multiphysics ist geplant."></a>
 
 <!-- AGENT-READABLE DIAGRAM SUMMARY: The road ahead
 - Layer / Section 1: Agent hosts & harnesses. OpenAI Codex (Supported), DeepSeek Harness (In Development), Claude Code (Planned), Grok Build (Planned), Google Antigravity (In Development).
@@ -166,15 +166,15 @@ In die Entwicklung von VeriCAE fließen Erkenntnisse aus der laufenden Forschung
 
 *Diese Projekte prägen die weitere Entwicklung von VeriCAE und die vorgesehenen Anwendungen in der Forschung.*
 
-[Forschungsagenda](docs/vericae/RESEARCH-AGENDA.md) · [Fragen und Antworten](docs/vericae/QA.md) · [Integration und Kompatibilität](docs/COMPATIBILITY.md)
+[Forschungsagenda](../vericae/RESEARCH-AGENDA.md) · [Fragen und Antworten](../vericae/QA.md) · [Integration und Kompatibilität](../COMPATIBILITY.md)
 
 <br>
 
 ## 5. Entwickler und Mitwirkende
 
 <p align="center">
-  <a href="https://github.com/BrunelXian"><img src="docs/vericae/images/team-profiles.svg#founder" width="48%" alt="@BrunelXian – Gründer, Systemarchitekt und Maintainer, Brunel University of London"></a>
-  <a href="https://www.brunel.ac.uk/people/bin-wang"><img src="docs/vericae/images/team-profiles.svg#academic-guidance" width="48%" alt="Dr Bin Wang – wissenschaftliche Betreuung und Beratung in Forschungsfragen, Brunel University of London"></a>
+  <a href="https://github.com/BrunelXian"><img src="../vericae/images/team-profiles.svg#founder" width="48%" alt="@BrunelXian – Gründer, Systemarchitekt und Maintainer, Brunel University of London"></a>
+  <a href="https://www.brunel.ac.uk/people/bin-wang"><img src="../vericae/images/team-profiles.svg#academic-guidance" width="48%" alt="Dr Bin Wang – wissenschaftliche Betreuung und Beratung in Forschungsfragen, Brunel University of London"></a>
 </p>
 
 ### Am Projekt mitwirken
@@ -191,6 +191,6 @@ Sie können sich auf vielfältige Weise einbringen:
 
 Ob Sie neue Funktionen entwickeln, wissenschaftlich forschen oder Ihre Erfahrungen teilen – Ihr Beitrag ist willkommen.
 
-[Eröffnen Sie ein Issue](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/issues) oder [reichen Sie einen Pull Request ein](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/pulls).
+[Eröffnen Sie ein Issue](https://github.com/BrunelXian/VeriCAE/issues) oder [reichen Sie einen Pull Request ein](https://github.com/BrunelXian/VeriCAE/pulls).
 
-VeriCAE steht unter der Lizenz [Apache-2.0](LICENSE). Das Begleitprojekt AbqJobPilot verwendet die MIT-Lizenz.
+VeriCAE steht unter der Lizenz [Apache-2.0](../../LICENSE). Das Begleitprojekt AbqJobPilot verwendet die MIT-Lizenz.
