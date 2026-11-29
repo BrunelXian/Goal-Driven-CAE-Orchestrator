@@ -103,24 +103,38 @@ product/vericae/
 
 ## 3. Installation
 
-**VeriCAE 1.0.0** requires a Codex installation with local plugin marketplace support. Abaqus is not required for research planning or offline model review.
+VeriCAE currently runs on Codex Desktop and requires an existing Abaqus installation for numerical experiments.
 
-1. Download [VeriCAE-1.0.0.zip](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/download/v1.0.0/VeriCAE-1.0.0.zip), verify the [SHA-256](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/download/v1.0.0/VeriCAE-1.0.0.zip.sha256) and extract it to a permanent folder.
-2. Open PowerShell in the directory containing the extracted `VeriCAE-1.0.0` folder and register the local marketplace:
+### Install VeriCAE
 
-```powershell
-codex plugin marketplace add ./VeriCAE-1.0.0
-codex plugin add vericae-research --marketplace vericae-public --json
-codex plugin list --marketplace vericae-public --json
+Download VeriCAE from the [latest release](https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/releases/latest).
+
+Open Codex and paste the following prompt:
+
+```yaml
+Install VeriCAE from the downloaded release package.
+
+Follow the official installation guide:
+https://github.com/BrunelXian/Goal-Driven-CAE-Orchestrator/blob/main/docs/INSTALL.md
+
+Verify that the plugin is installed and all three research skills are available.
 ```
 
-3. Open your research workspace in Codex Desktop. Verify that the three VeriCAE skills are available at version 1.0.0, then use **Initiate CAE Research** to begin.
+### Connect to Abaqus
 
-For example, ask: *"Plan a cantilever tip-displacement study. Identify the reference model and acceptance criteria, and show me the Research Card before creating files."*
+Download [AbqJobPilot](https://github.com/BrunelXian/AbqJobPilot/releases/latest) and configure your existing Abaqus installation.
 
-**Optional execution platform:** [Download AbqJobPilot 1.0.0 for Windows x64](https://github.com/BrunelXian/AbqJobPilot/releases/download/v1.0.0/AbqJobPilot-1.0.0-Windows-x64-Setup.exe). The installer is unsigned. Use your own licensed Abaqus installation and configure it in AbqJobPilot Settings; real execution requires a separately authorized, supported environment.
+Use **Set Up Research Environment** to verify the computational environment.
 
-[Full installation instructions](docs/INSTALL.md) · [Compatibility and requirements](docs/COMPATIBILITY.md) · [Offline numerical replay — no Abaqus required](docs/vericae/demo/README.md)
+### Start your first study
+
+Simply tell Codex what you want to investigate:
+
+```css
+Use VeriCAE to investigate how notch geometry affects the stiffness of a cantilever beam.
+```
+
+[Installation Guide](docs/INSTALL.md) · [Compatibility & Requirements](docs/COMPATIBILITY.md)
 
 ## 4. Development Roadmap
 
