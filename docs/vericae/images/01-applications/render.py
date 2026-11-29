@@ -210,7 +210,7 @@ class Drawing:
         )
         self.path(g, d, fill=tint(self.colors["paper"], self.colors[card["color"]], 0.29), weight=2.4)
 
-    def card(self, index, card, lines, height, body_y, rule_y):
+    def card(self, index, card, lines, body_size, height, body_y, rule_y):
         layout, sizes = self.lay, self.sizes
         col, row = index % layout["columns"], index // layout["columns"]
         x = layout["margin"] + col * (self.column + layout["columnGap"])
@@ -249,7 +249,7 @@ class Drawing:
         SKETCHES[card["id"]](self, drawing, data["labels"], color)
         for i, line in enumerate(lines):
             self.text(
-                g, p, body_y + i * layout["bodyLeading"], line, sizes["body"], "body", color="muted"
+                g, p, body_y + i * layout["bodyLeading"], line, body_size, "body", color="muted"
             )
         self.path(
             g,
@@ -267,12 +267,14 @@ class Drawing:
 
     def render(self):
         layout, sizes = self.lay, self.sizes
-        lines = [
-            self.wrap(self.copy["cards"][c["id"]]["body"], self.inner - 3, sizes["body"])
-            for c in self.cards
-        ]
+        bodies = []
+        for card in self.cards:
+            data = self.copy["cards"][card["id"]]
+            size = data.get("bodySize", sizes["body"])
+            bodies.append((self.wrap(data["body"], self.inner - 3, size), size))
         body_y = layout["artTop"] + layout["artHeight"] + layout["bodyGap"]
-        rule_y = body_y + (max(map(len, lines)) - 1) * layout["bodyLeading"] + layout["ruleGap"]
+        line_count = max(len(lines) for lines, size in bodies)
+        rule_y = body_y + (line_count - 1) * layout["bodyLeading"] + layout["ruleGap"]
         height = rule_y + layout["exampleGap"] + layout["bottom"]
         rows = (len(self.cards) + layout["columns"] - 1) // layout["columns"]
         canvas_h = layout["gridTop"] + rows * height + (rows - 1) * layout["rowGap"] + layout["margin"]
@@ -282,8 +284,8 @@ class Drawing:
             viewBox=f"0 0 {layout['width']} {canvas_h}",
         )
         node(self.root, "rect", width="100%", height="100%", fill=self.colors["paper"])
-        for i, (card, body_lines) in enumerate(zip(self.cards, lines)):
-            self.card(i, card, body_lines, height, body_y, rule_y)
+        for i, (card, (lines, size)) in enumerate(zip(self.cards, bodies)):
+            self.card(i, card, lines, size, height, body_y, rule_y)
         return ET.tostring(self.root, encoding="unicode") + "\n"
 
 

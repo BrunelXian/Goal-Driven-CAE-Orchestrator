@@ -5,7 +5,8 @@
     "discovery": {
       "name": "Scientific Discovery",
       "question": "Why?",
-      "body": "Discover physical mechanisms, scaling laws and counterexamples through agent-led numerical experiments.",
+      "body": "Formulate hypotheses and design targeted simulations to uncover governing mechanisms behind unexpected responses.",
+      "bodySize": 19,
       "example": "Agent-led discovery of physical laws and counterexamples",
       "labels": {
         "force": "Force",
